@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>Editor Pro — Portfólio</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:#0d0d0d;display:flex;height:100vh;overflow:hidden}
+/* SIDEBAR */
+#sb{width:300px;min-width:300px;background:#111;display:flex;flex-direction:column;height:100vh;overflow-y:auto;border-right:1px solid #1e1e1e}
+.sbh{padding:1rem 1.25rem;background:#0a0a0a;border-bottom:1px solid #1e1e1e}
+.sbh h2{font-size:12px;font-weight:500;letter-spacing:0.1em;color:#fff}
+.sbh p{font-size:10px;color:#444;margin-top:2px}
+.tabs{display:flex;background:#0a0a0a;border-bottom:1px solid #1e1e1e}
+.tab{flex:1;padding:0.6rem 0;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#444;cursor:pointer;text-align:center;border:none;background:none;border-bottom:2px solid transparent;transition:color 0.2s}
+.tab.on{color:#fff;border-bottom-color:#fff}
+.tp{display:none;flex-direction:column;gap:0.75rem;padding:1rem 1.25rem}
+.tp.on{display:flex}
+.fl{font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:#444;margin-bottom:0.25rem;display:block}
+.fi{background:#0d0d0d;border:1px solid #1e1e1e;padding:0.5rem 0.7rem;font-family:'DM Sans',sans-serif;font-size:12px;color:#ddd;outline:none;width:100%;border-radius:2px;transition:border-color 0.2s}
+.fi:focus{border-color:#444}
+textarea.fi{resize:none;line-height:1.5}
+.fg{display:flex;flex-direction:column;gap:0.25rem}
+.div{font-size:9px;letter-spacing:0.15em;text-transform:uppercase;color:#2a2a2a;padding:0.5rem 0 0.15rem;border-top:1px solid #181818;margin-top:0.1rem}
+/* themes */
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem}
+.tbtn{border:2px solid transparent;border-radius:4px;overflow:hidden;cursor:pointer;background:none;padding:0;transition:border-color 0.2s}
+.tbtn.on{border-color:#fff}
+.tpv{height:52px;display:flex;flex-direction:column}
+.tn{font-size:9px;text-align:center;padding:3px 0;letter-spacing:0.06em}
+/* color */
+.cr{display:grid;grid-template-columns:1fr 1fr;gap:0.5rem}
+.cf{display:flex;flex-direction:column;gap:0.2rem}
+.cw{display:flex;align-items:center;gap:0.4rem;background:#0d0d0d;border:1px solid #1e1e1e;padding:0.35rem 0.6rem;border-radius:2px}
+.cw input[type=color]{width:20px;height:20px;border:none;cursor:pointer;background:none;padding:0}
+.cv{font-size:10px;color:#444;font-family:monospace}
+/* sections list */
+.sec-item{background:#0d0d0d;border:1px solid #1e1e1e;border-radius:3px;overflow:hidden;margin-bottom:0.5rem}
+.sec-head{display:flex;align-items:center;gap:0.5rem;padding:0.6rem 0.75rem;cursor:pointer;user-select:none}
+.sec-handle{color:#333;font-size:14px;cursor:grab}
+.sec-name{font-size:12px;color:#ccc;flex:1}
+.sec-type{font-size:9px;letter-spacing:0.1em;color:#444;text-transform:uppercase;background:#1a1a1a;padding:2px 6px;border-radius:2px}
+.sec-toggle{color:#444;font-size:14px;transition:transform 0.2s}
+.sec-body{display:none;padding:0.75rem;border-top:1px solid #1e1e1e;flex-direction:column;gap:0.6rem}
+.sec-body.open{display:flex}
+.sec-actions{display:flex;gap:0.4rem;padding:0 0.75rem 0.75rem}
+.sa{background:#0d0d0d;border:1px solid #1e1e1e;color:#555;font-size:10px;padding:3px 8px;cursor:pointer;border-radius:2px;transition:color 0.2s,border-color 0.2s}
+.sa:hover{color:#ccc;border-color:#444}
+.sa.red:hover{color:#e55;border-color:#e55}
+/* photo grid in editor */
+.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin-top:4px}.pg img{loading:lazy}
+.pt{aspect-ratio:1;background:#1a1a1a;border-radius:2px;overflow:hidden;position:relative;cursor:pointer}
+.pt img{width:100%;height:100%;object-fit:cover}
+.pt .px{position:absolute;top:2px;right:2px;background:rgba(180,0,0,0.8);color:#fff;border:none;border-radius:50%;width:16px;height:16px;font-size:10px;cursor:pointer;display:none;align-items:center;justify-content:center;line-height:1}
+.pt:hover .px{display:flex}
+.pt.cov{outline:2px solid #fff}
+.padd{aspect-ratio:1;background:#0d0d0d;border:1px dashed #2a2a2a;border-radius:2px;display:flex;align-items:center;justify-content:center;color:#333;font-size:18px;cursor:pointer;transition:border-color 0.2s,color 0.2s}
+.padd:hover{border-color:#555;color:#aaa}
+/* add section */
+.add-sec{display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;margin-top:0.5rem}
+.as-btn{background:#0d0d0d;border:1px dashed #2a2a2a;color:#444;font-size:10px;padding:0.6rem 0.4rem;cursor:pointer;border-radius:2px;text-align:center;letter-spacing:0.06em;transition:all 0.2s;line-height:1.4}
+.as-btn:hover{border-color:#555;color:#ccc}
+/* export btn */
+.expbtn{margin:1rem 1.25rem;background:#fff;color:#000;border:none;padding:0.75rem;font-family:'DM Sans',sans-serif;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;border-radius:2px;transition:opacity 0.2s}
+.expbtn:hover{opacity:0.85}
+/* PREVIEW */
+#pv{flex:1;overflow-y:auto}
+.pvbar{background:#000;color:#fff;font-size:9px;letter-spacing:0.15em;text-transform:uppercase;padding:0.35rem 1rem;display:flex;justify-content:space-between}
+.pvbar span{opacity:0.35}
+#sf{width:100%}
+</style>
+</head>
+<body>
+<div id="sb">
+  <div class="sbh">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+      <h2>Editor Pro</h2>
+      <div style="display:flex;gap:4px">
+        <button onclick="saveProject()" title="Salvar progresso (sem fotos)" style="background:#1a1a1a;border:1px solid #2a2a2a;color:#aaa;font-size:10px;padding:3px 8px;cursor:pointer;border-radius:2px;transition:all 0.2s" onmouseover="this.style.borderColor='#555';this.style.color='#fff'" onmouseout="this.style.borderColor='#2a2a2a';this.style.color='#aaa'">💾 Salvar</button>
+        <button onclick="saveEditorFile()" title="Salvar editor completo com fotos" style="background:#1a1a1a;border:1px solid #c8f356;color:#c8f356;font-size:10px;padding:3px 8px;cursor:pointer;border-radius:2px;transition:all 0.2s" onmouseover="this.style.background='#c8f356';this.style.color='#000'" onmouseout="this.style.background='#1a1a1a';this.style.color='#c8f356'">📦 Salvar com fotos</button>
+        <button onclick="loadFromFile()" title="Carregar editor salvo com fotos" style="background:#1a1a1a;border:1px solid #2a2a2a;color:#aaa;font-size:10px;padding:3px 8px;cursor:pointer;border-radius:2px;transition:all 0.2s" onmouseover="this.style.borderColor='#555';this.style.color='#fff'" onmouseout="this.style.borderColor='#2a2a2a';this.style.color='#aaa'">📂 Carregar arquivo</button>
+      </div>
+    </div>
+    <p id="save-msg" style="font-size:10px;color:#555;min-height:14px">⚠ Salve sempre antes de fechar!</p>
+  </div>
+  <div class="tabs">
+    <button class="tab on" onclick="swTab('tema',this)">Tema</button>
+    <button class="tab" onclick="swTab('pagina',this)">Página</button>
+    <button class="tab" onclick="swTab('dados',this)">Dados</button>
+  </div>
+
+  <!-- TEMA -->
+  <div class="tp on" id="tp-tema">
+    <p class="div" style="border-top:none;padding-top:0">Temas prontos</p>
+    <div class="tg" id="tg"></div>
+    <p class="div">Cores</p>
+    <div class="cr">
+      <div class="cf"><label class="fl">Fundo</label><div class="cw"><input type="color" id="c-bg" oninput="cc()"><span class="cv" id="cv-bg">#faf9f7</span></div></div>
+      <div class="cf"><label class="fl">Fundo 2</label><div class="cw"><input type="color" id="c-b2" oninput="cc()"><span class="cv" id="cv-b2">#f3f1ed</span></div></div>
+      <div class="cf"><label class="fl">Texto</label><div class="cw"><input type="color" id="c-ink" oninput="cc()"><span class="cv" id="cv-ink">#111110</span></div></div>
+      <div class="cf"><label class="fl">Texto 2</label><div class="cw"><input type="color" id="c-i2" oninput="cc()"><span class="cv" id="cv-i2">#555550</span></div></div>
+      <div class="cf"><label class="fl">Bordas</label><div class="cw"><input type="color" id="c-ln" oninput="cc()"><span class="cv" id="cv-ln">#e0ddd7</span></div></div>
+      <div class="cf"><label class="fl">Destaque</label><div class="cw"><input type="color" id="c-ac" oninput="cc()"><span class="cv" id="cv-ac">#111110</span></div></div>
+    </div>
+    <p class="div">Tipografia</p>
+    <div class="fg"><label class="fl">Fonte dos títulos</label>
+      <select class="fi" id="ft" onchange="render()">
+        <option value="'Cormorant Garamond',serif">Cormorant (elegante)</option>
+        <option value="'Playfair Display',serif">Playfair Display (clássico)</option>
+        <option value="'Syne',sans-serif">Syne (moderno)</option>
+        <option value="'Space Mono',monospace">Space Mono (tech)</option>
+        <option value="'DM Sans',sans-serif">DM Sans (clean)</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- PÁGINA -->
+  <div class="tp" id="tp-pagina">
+    <p class="div" style="border-top:none;padding-top:0">Seções da página</p>
+    <p style="font-size:10px;color:#333;line-height:1.6">Arraste para reordenar. Clique para expandir e editar. Use os botões para adicionar ou remover.</p>
+    <div id="secs-list"></div>
+    <p class="div">Adicionar seção</p>
+    <div class="add-sec">
+      <button class="as-btn" onclick="addSec('hero')">🏠 Hero<br><span style="color:#333">Capa / Apresentação</span></button>
+      <button class="as-btn" onclick="addSec('about')">👤 Sobre<br><span style="color:#333">Texto + tagline</span></button>
+      <button class="as-btn" onclick="addSec('portfolio')">🖼 Portfólio<br><span style="color:#333">Ensaio com fotos</span></button>
+      <button class="as-btn" onclick="addSec('gallery')">📷 Galeria<br><span style="color:#333">Grade livre</span></button>
+      <button class="as-btn" onclick="addSec('text')">📝 Texto<br><span style="color:#333">Bloco de texto</span></button>
+      <button class="as-btn" onclick="addSec('services')">⚡ Serviços<br><span style="color:#333">Cards de serviços</span></button>
+      <button class="as-btn" onclick="addSec('contact')">✉ Contato<br><span style="color:#333">Formulário + links</span></button>
+      <button class="as-btn" onclick="addSec('albums')">🗂 Álbuns<br><span style="color:#333">Grade com hover</span></button>
+      <button class="as-btn" onclick="addSec('divider')">— Divisor<br><span style="color:#333">Linha separadora</span></button>
+    </div>
+  </div>
+
+  <!-- DADOS GLOBAIS -->
+  <div class="tp" id="tp-dados">
+    <p class="div" style="border-top:none;padding-top:0">Identidade</p>
+    <div class="fg"><label class="fl">Nome</label><input class="fi" id="g-nome" value="Daniel" oninput="render()"></div>
+    <div class="fg"><label class="fl">Sobrenome / artístico</label><input class="fi" id="g-sob" value="Rafael" oninput="render()"></div>
+    <div class="fg"><label class="fl">Especialidade</label><input class="fi" id="g-esp" value="Fotografia & Vídeo" oninput="render()"></div>
+    <p class="div">Contato global</p>
+    <div class="fg"><label class="fl">Email</label><input class="fi" id="g-email" value="danielrafaelfotos@email.com" oninput="render()"></div>
+    <div class="fg"><label class="fl">Instagram (exibição)</label><input class="fi" id="g-ig" value="@danielrafaelfotos" oninput="render()"></div>
+    <div class="fg"><label class="fl">Instagram (URL)</label><input class="fi" id="g-ig-url" value="https://instagram.com/danielrafaelfotos" oninput="render()"></div>
+    <div class="fg"><label class="fl">WhatsApp (exibição)</label><input class="fi" id="g-wa" value="+55 (82) 9 9999-9999" oninput="render()"></div>
+    <div class="fg"><label class="fl">WhatsApp (só números)</label><input class="fi" id="g-wa-num" value="5582999999999" oninput="render()" placeholder="5511999999999"></div>
+    <div class="fg"><label class="fl">Mensagem padrão WhatsApp</label><textarea class="fi" id="g-wa-msg" oninput="render()" style="height:50px">Olá Daniel! Vi seu portfólio e gostaria de um orçamento.</textarea></div>
+    <div class="fg"><label class="fl">Localização</label><input class="fi" id="g-loc" value="Alagoas, Brasil" oninput="render()"></div>
+  </div>
+
+  <div style="padding:0 1.25rem;margin-bottom:0.5rem">
+  <button onclick="saveProject()" style="width:100%;background:#1a1a1a;border:1px solid #2a2a2a;color:#aaa;padding:0.6rem;font-family:'DM Sans',sans-serif;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;border-radius:2px;margin-bottom:6px;transition:all 0.2s" onmouseover="this.style.borderColor='#555';this.style.color='#fff'" onmouseout="this.style.borderColor='#2a2a2a';this.style.color='#aaa'">💾 Salvar progresso</button>
+</div>
+<button class="expbtn" onclick="saveProject();render();setTimeout(exportSite,500)">⬇ Baixar site finalizado</button>
+</div>
+
+<div id="pv">
+  <div class="pvbar"><span>Pré-visualização ao vivo</span><span id="pvi">—</span></div>
+  <div id="sf"></div>
+</div>
+
+<script>
+// ─────────────────────────────────────────────
+// THEMES
+// ─────────────────────────────────────────────
+const THEMES=[
+  {id:'bege',  name:'Bege',     bg:'#faf9f7',b2:'#f3f1ed',ink:'#111110',i2:'#555550',ln:'#e0ddd7',ac:'#111110',ft:"'Cormorant Garamond',serif"},
+  {id:'dark',  name:'Dark',     bg:'#0e0e0d',b2:'#161614',ink:'#f0ede6',i2:'#888880',ln:'#2a2a28',ac:'#c8f356',ft:"'Syne',sans-serif"},
+  {id:'cream', name:'Creme',    bg:'#fdf8f0',b2:'#f5ede0',ink:'#2c1810',i2:'#7a5c3a',ln:'#e8d5b0',ac:'#c9973a',ft:"'Playfair Display',serif"},
+  {id:'slate', name:'Slate',    bg:'#f4f5f7',b2:'#eaecf0',ink:'#1a1d23',i2:'#4a5568',ln:'#d1d5db',ac:'#3b82f6',ft:"'DM Sans',sans-serif"},
+  {id:'noir',  name:'Noir',     bg:'#ffffff',b2:'#f5f5f5',ink:'#000000',i2:'#666666',ln:'#e0e0e0',ac:'#000000',ft:"'Space Mono',monospace"},
+  {id:'forest',name:'Floresta', bg:'#f2f5f0',b2:'#e8ede4',ink:'#1c2b1a',i2:'#4a6b46',ln:'#c8d9c4',ac:'#2d5a27',ft:"'Cormorant Garamond',serif"},
+  {id:'rose',  name:'Rosa',     bg:'#fdf4f5',b2:'#f9e8eb',ink:'#2d1418',i2:'#7a4a52',ln:'#e8c5cb',ac:'#c9475a',ft:"'Playfair Display',serif"},
+  {id:'tech',  name:'Tech',     bg:'#0d1117',b2:'#161b22',ink:'#e6edf3',i2:'#7d8590',ln:'#30363d',ac:'#58a6ff',ft:"'Space Mono',monospace"},
+]
+let CT=THEMES[0]
+
+function buildThemes(){
+  document.getElementById('tg').innerHTML=THEMES.map(t=>`
+    <button class="tbtn${t.id===CT.id?' on':''}" id="tb-${t.id}" onclick="applyTheme('${t.id}')">
+      <div class="tpv" style="background:${t.bg}">
+        <div style="height:12px;background:${t.b2};border-bottom:1px solid ${t.ln};display:flex;align-items:center;padding:0 5px;gap:3px">
+          <div style="width:14px;height:2px;background:${t.ink};border-radius:1px;opacity:.7"></div>
+          <div style="width:10px;height:2px;background:${t.i2};border-radius:1px;opacity:.5"></div>
+        </div>
+        <div style="flex:1;display:grid;grid-template-columns:1fr 1fr">
+          <div style="display:flex;flex-direction:column;justify-content:flex-end;padding:3px 5px">
+            <div style="height:5px;width:65%;background:${t.ink};border-radius:1px;margin-bottom:2px"></div>
+            <div style="height:2px;width:45%;background:${t.i2};border-radius:1px;opacity:.5"></div>
+          </div>
+          <div style="background:${t.b2};display:flex;align-items:center;justify-content:center;opacity:.25">
+            <div style="font-size:14px;color:${t.ink}">◻</div>
+          </div>
+        </div>
+      </div>
+      <div class="tn" style="background:${t.b2};color:${t.i2}">${t.name}</div>
+    </button>`).join('')
+}
+
+function applyTheme(id){
+  CT=THEMES.find(t=>t.id===id)||THEMES[0]
+  document.querySelectorAll('.tbtn').forEach(b=>b.classList.remove('on'))
+  document.getElementById('tb-'+id)?.classList.add('on')
+  ;['bg','b2','ink','i2','ln','ac'].forEach(k=>{
+    document.getElementById('c-'+k).value=CT[k]
+    document.getElementById('cv-'+k).textContent=CT[k]
+  })
+  document.getElementById('ft').value=CT.ft
+  render()
+}
+
+function cc(){
+  ;['bg','b2','ink','i2','ln','ac'].forEach(k=>{
+    CT[k]=document.getElementById('c-'+k).value
+    document.getElementById('cv-'+k).textContent=CT[k]
+  })
+  document.querySelectorAll('.tbtn').forEach(b=>b.classList.remove('on'))
+  render()
+}
+
+// ─────────────────────────────────────────────
+// STATE
+// ─────────────────────────────────────────────
+
+function nl2br(t){return t.split("\n").join("<br>")}
+function uid(){return '_'+Math.random().toString(36).slice(2,9)}
+function v(id){return document.getElementById(id)?.value||''}
+function g(k){return v('g-'+k)}
+
+// ── Find section by sid (stable ID, never changes) ──
+function byId(sid){return sections.find(s=>s.id===sid)}
+function idxOf(sid){return sections.findIndex(s=>s.id===sid)}
+
+let sections=[
+  {id:uid(),type:'hero',     name:'Capa',               visible:true, data:{heroImg:null,stat1n:'5+',stat1l:'Anos',stat2n:'200+',stat2l:'Projetos',desc:'Capturo histórias reais com olhar preciso e estética profissional.'}},
+  {id:uid(),type:'about',    name:'Sobre mim',           visible:true, data:{tagline:'Imagens que comunicam antes das palavras.',text:'Sou Daniel Rafael, fotógrafo e videomaker com mais de 5 anos de experiência. Atendo clientes em todo o Brasil com foco em projetos comerciais e editoriais.'}},
+  {id:uid(),type:'portfolio',name:'Casamento Ana & João',visible:true, data:{desc:'Ensaio realizado em março de 2024.',layout:'grid',cover:0,photos:[]}},
+  {id:uid(),type:'portfolio',name:'Editorial Moda',      visible:true, data:{desc:'Campanha primavera 2024.',layout:'featured',cover:0,photos:[]}},
+  {id:uid(),type:'services', name:'Serviços',            visible:true, data:{items:[{name:'Fotografia Comercial',desc:'Produtos, marcas e campanhas'},{name:'Filmagem & Edição',desc:'Vídeos institucionais e reels'},{name:'Fotografia de Eventos',desc:'Corporativos e casamentos'},{name:'Conteúdo para Social',desc:'Fotos e vídeos para redes'}]}},
+  {id:uid(),type:'contact',  name:'Contato',             visible:true, data:{intro:'Tem um projeto em mente? Entre em contato e vamos criar algo incrível juntos.'}},
+]
+
+// ─────────────────────────────────────────────
+// CORE UPDATE — always use sid, never index
+// ─────────────────────────────────────────────
+function upd(sid, key, val){
+  const s=byId(sid); if(!s) return
+  s.data[key]=val
+  render()
+}
+
+function updName(sid, val){
+  const s=byId(sid); if(!s) return
+  s.name=val
+  // update the label in the sec-head without rebuilding
+  const el=document.querySelector(`#si-${sid} .sec-name`)
+  if(el) el.textContent=val
+  render()
+}
+
+function updServiceField(sid, ji, key, val){
+  const s=byId(sid); if(!s) return
+  s.data.items[ji][key]=val
+  render()
+}
+
+function addService(sid){
+  const s=byId(sid); if(!s) return
+  s.data.items.push({name:'Novo serviço',desc:'Descrição'})
+  rebuildSecBody(sid)
+  render()
+}
+
+function remService(sid, ji){
+  const s=byId(sid); if(!s) return
+  s.data.items.splice(ji,1)
+  rebuildSecBody(sid)
+  render()
+}
+
+function setCov(sid, pi){
+  const s=byId(sid); if(!s) return
+  s.data.cover=pi
+  rebuildSecBody(sid)
+  render()
+}
+
+function remPhoto(sid, pi){
+  const s=byId(sid); if(!s) return
+  s.data.photos.splice(pi,1)
+  if(s.data.cover>=s.data.photos.length) s.data.cover=0
+  rebuildSecBody(sid)
+  render()
+}
+
+function clearPhotos(sid){
+  const s=byId(sid); if(!s) return
+  s.data.photos=[]; s.data.cover=0
+  rebuildSecBody(sid); render()
+}
+
+function removeHeroImg(sid){
+  const s=byId(sid); if(!s) return
+  s.data.heroImg=null
+  rebuildSecBody(sid); render()
+}
+
+// Rebuild only the body of one section (preserves open/closed state)
+function rebuildSecBody(sid){
+  const body=document.getElementById('sb-'+sid)
+  if(!body) return
+  const s=byId(sid)
+  if(!s) return
+  const i=idxOf(sid)
+  body.innerHTML=secEditor(s,sid)
+}
+
+// ─────────────────────────────────────────────
+// SECTIONS LIST UI
+// ─────────────────────────────────────────────
+const TYPE_LABEL={hero:'Hero',about:'Sobre',portfolio:'Portfólio',gallery:'Galeria',albums:'Álbuns',text:'Texto',services:'Serviços',contact:'Contato',divider:'Divisor'}
+
+// Track which sections are open
+const openSecs=new Set()
+
+function buildSecs(){
+  const el=document.getElementById('secs-list')
+  el.innerHTML=sections.map((s,i)=>`
+    <div class="sec-item" id="si-${s.id}" draggable="true" ondragstart="dstart('${s.id}')" ondragover="dover(event,'${s.id}')" ondrop="ddrop(event,'${s.id}')">
+      <div class="sec-head" onclick="toggleSec('${s.id}')">
+        <span class="sec-handle" title="Arraste para reordenar">⠿</span>
+        <span class="sec-name" style="${!s.visible?'opacity:0.4':''}">${s.name}</span>
+        <span class="sec-type">${TYPE_LABEL[s.type]||s.type}</span>
+        <span class="sec-toggle" id="st-${s.id}">${openSecs.has(s.id)?'▾':'▸'}</span>
+      </div>
+      <div class="sec-body${openSecs.has(s.id)?' open':''}" id="sb-${s.id}">
+        ${secEditor(s,s.id)}
+      </div>
+      <div class="sec-actions">
+        <button class="sa" onclick="moveSec('${s.id}',-1)" ${i===0?'disabled':''}>↑</button>
+        <button class="sa" onclick="moveSec('${s.id}',1)" ${i===sections.length-1?'disabled':''}>↓</button>
+        <button class="sa" onclick="toggleVis('${s.id}')">${s.visible?'👁 Ocultar':'👁 Mostrar'}</button>
+        <button class="sa" onclick="dupSec('${s.id}')">⎘ Duplicar</button>
+        <button class="sa red" onclick="delSec('${s.id}')">✕ Remover</button>
+      </div>
+    </div>`).join('')
+}
+
+// secEditor now uses sid (stable) instead of index
+function secEditor(s, sid){
+  const d=s.data
+  if(s.type==='hero') return `
+    <div class="fg"><label class="fl">Frase de impacto</label>
+      <textarea class="fi" style="height:55px" oninput="upd('${sid}','desc',this.value)">${d.desc||''}</textarea></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem">
+      <div class="fg"><label class="fl">Stat 1 — número</label><input class="fi" value="${d.stat1n||'5+'}" oninput="upd('${sid}','stat1n',this.value)"></div>
+      <div class="fg"><label class="fl">Stat 1 — label</label><input class="fi" value="${d.stat1l||'Anos'}" oninput="upd('${sid}','stat1l',this.value)"></div>
+      <div class="fg"><label class="fl">Stat 2 — número</label><input class="fi" value="${d.stat2n||'200+'}" oninput="upd('${sid}','stat2n',this.value)"></div>
+      <div class="fg"><label class="fl">Stat 2 — label</label><input class="fi" value="${d.stat2l||'Projetos'}" oninput="upd('${sid}','stat2l',this.value)"></div>
+    </div>
+    <div class="fg"><label class="fl">Foto de capa</label>
+      <div class="padd" onclick="pickHero('${sid}')" style="height:80px;font-size:13px;border-radius:3px;overflow:hidden">
+        ${d.heroImg?`<img src="${d.heroImg}" style="width:100%;height:100%;object-fit:cover">`:'+  Adicionar foto'}
+      </div>
+      ${d.heroImg?`<button class="sa red" onclick="removeHeroImg('${sid}')" style="margin-top:4px;width:100%">✕ Remover foto</button>`:''}
+    </div>`
+
+  if(s.type==='about') return `
+    <div class="fg"><label class="fl">Tagline</label>
+      <input class="fi" value="${d.tagline||''}" oninput="upd('${sid}','tagline',this.value)"></div>
+    <div class="fg"><label class="fl">Texto</label>
+      <textarea class="fi" style="height:80px" oninput="upd('${sid}','text',this.value)">${d.text||''}</textarea></div>`
+
+  if(s.type==='portfolio') return `
+    <div class="fg"><label class="fl">Nome do ensaio / projeto</label>
+      <input class="fi" value="${s.name}" oninput="updName('${sid}',this.value)"></div>
+    <div class="fg"><label class="fl">Descrição</label>
+      <textarea class="fi" style="height:55px" oninput="upd('${sid}','desc',this.value)">${d.desc||''}</textarea></div>
+    <div class="fg"><label class="fl">Layout</label>
+      <select class="fi" onchange="upd('${sid}','layout',this.value)">
+        <option value="grid"${d.layout==='grid'?' selected':''}>Grade quadrada</option>
+        <option value="masonry"${d.layout==='masonry'?' selected':''}>Mosaico</option>
+        <option value="row"${d.layout==='row'?' selected':''}>Linha horizontal</option>
+        <option value="featured"${d.layout==='featured'?' selected':''}>Destaque + grade</option>
+        <option value="duo"${d.layout==='duo'?' selected':''}>Dois por linha</option>
+        <option value="full"${d.layout==='full'?' selected':''}>Largura total</option>
+      </select>
+    </div>
+    <div class="fg"><label class="fl">Fotos — clique na imagem para definir capa (borda branca)</label>
+      <div class="pg">
+        ${(d.photos||[]).map((ph,pi)=>`
+          <div class="pt${d.cover===pi?' cov':''}" draggable="true" onclick="setCov('${sid}',${pi})" ondragstart="pgDragStart(event,'${sid}','portfolio',${pi})" ondragover="pgDragOver(event)" ondrop="pgDrop(event,'${sid}','portfolio',${pi})" ondragend="pgDragEnd(event)">
+            <img src="${ph}">
+            <button class="px" onclick="event.stopPropagation();remPhoto('${sid}',${pi})">×</button>
+          </div>`).join('')}
+        <div class="padd" onclick="pickPhotos('${sid}')">+</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:0.4rem;flex-wrap:wrap">
+      <button class="sa" onclick="pickPhotos('${sid}')">+ Adicionar fotos</button>
+      ${(d.photos||[]).length>0?`<button class="sa red" onclick="clearPhotos('${sid}')">✕ Limpar tudo</button>`:''}
+    </div>`
+
+  if(s.type==='gallery') return `
+    <div class="fg"><label class="fl">Título da galeria</label>
+      <input class="fi" value="${s.name}" oninput="updName('${sid}',this.value)"></div>
+    <div class="fg"><label class="fl">Layout</label>
+      <select class="fi" onchange="upd('${sid}','layout',this.value)">
+        <option value="grid"${d.layout==='grid'?' selected':''}>Grade</option>
+        <option value="masonry"${d.layout==='masonry'?' selected':''}>Mosaico</option>
+        <option value="row"${d.layout==='row'?' selected':''}>Linha horizontal</option>
+        <option value="duo"${d.layout==='duo'?' selected':''}>Dois por linha</option>
+      </select>
+    </div>
+    <div class="fg"><label class="fl">Fotos</label>
+      <div class="pg">
+        ${(d.photos||[]).map((ph,pi)=>`
+          <div class="pt" draggable="true" ondragstart="pgDragStart(event,'${sid}','gallery',${pi})" ondragover="pgDragOver(event)" ondrop="pgDrop(event,'${sid}','gallery',${pi})" ondragend="pgDragEnd(event)"><img src="${ph}" loading="lazy">
+            <button class="px" onclick="remPhoto('${sid}',${pi})">×</button>
+          </div>`).join('')}
+        <div class="padd" onclick="pickPhotos('${sid}')">+</div>
+      </div>
+    </div>`
+
+  if(s.type==='text') return `
+    <div class="fg"><label class="fl">Título</label>
+      <input class="fi" value="${s.name}" oninput="updName('${sid}',this.value)"></div>
+    <div class="fg"><label class="fl">Conteúdo</label>
+      <textarea class="fi" style="height:100px" oninput="upd('${sid}','text',this.value)">${d.text||''}</textarea></div>
+    <div class="fg"><label class="fl">Alinhamento</label>
+      <select class="fi" onchange="upd('${sid}','align',this.value)">
+        <option value="left"${d.align==='left'?' selected':''}>Esquerda</option>
+        <option value="center"${d.align==='center'?' selected':''}>Centro</option>
+        <option value="right"${d.align==='right'?' selected':''}>Direita</option>
+      </select>
+    </div>`
+
+  if(s.type==='services') return `
+    <div class="fg"><label class="fl">Título da seção</label>
+      <input class="fi" value="${s.name}" oninput="updName('${sid}',this.value)"></div>
+    ${(d.items||[]).map((item,ji)=>`
+      <div style="background:#0a0a0a;border:1px solid #1e1e1e;border-radius:3px;padding:0.6rem;display:flex;flex-direction:column;gap:0.4rem">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
+          <span style="font-size:9px;color:#333;letter-spacing:0.1em;text-transform:uppercase">Serviço ${ji+1}</span>
+          <button class="sa red" onclick="remService('${sid}',${ji})">✕</button>
+        </div>
+        <input class="fi" value="${item.name}" placeholder="Nome do serviço" oninput="updServiceField('${sid}',${ji},'name',this.value)">
+        <input class="fi" value="${item.desc}" placeholder="Descrição breve" oninput="updServiceField('${sid}',${ji},'desc',this.value)">
+      </div>`).join('')}
+    <button class="sa" onclick="addService('${sid}')" style="align-self:flex-start;margin-top:4px">+ Adicionar serviço</button>`
+
+  if(s.type==='contact') return `
+    <div class="fg"><label class="fl">Título</label>
+      <input class="fi" value="${s.name}" oninput="updName('${sid}',this.value)"></div>
+    <div class="fg"><label class="fl">Texto introdutório</label>
+      <textarea class="fi" style="height:50px" oninput="upd('${sid}','intro',this.value)">${d.intro||''}</textarea></div>
+    <p style="font-size:10px;color:#333;line-height:1.6;margin-top:4px">Email, WhatsApp e Instagram vêm da aba Dados.</p>`
+
+  if(s.type==='albums') return `
+    <div class="fg"><label class="fl">Título da seção</label>
+      <input class="fi" value="${s.name}" oninput="updName('${sid}',this.value)"></div>
+    <div class="fg"><label class="fl">Colunas na grade</label>
+      <select class="fi" onchange="upd('${sid}','cols',+this.value)">
+        <option value="2"${d.cols===2?' selected':''}>2 colunas</option>
+        <option value="3"${d.cols===3?' selected':''}>3 colunas</option>
+        <option value="4"${d.cols===4?' selected':''}>4 colunas</option>
+      </select>
+    </div>
+    ${(d.items||[]).map((item,ji)=>`
+      <div style="background:#0a0a0a;border:1px solid #1e1e1e;border-radius:3px;padding:0.75rem;display:flex;flex-direction:column;gap:0.5rem;margin-bottom:0.25rem">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <span style="font-size:10px;color:#aaa;font-weight:500">${item.name||'Álbum '+(ji+1)} — ${(item.photos||[]).length} foto${(item.photos||[]).length!==1?'s':''}</span>
+          <button class="sa red" onclick="remAlbumItem('${sid}',${ji})">✕</button>
+        </div>
+        <input class="fi" value="${item.name}" placeholder="Nome do álbum" oninput="updAlbumItem('${sid}',${ji},'name',this.value)">
+        <label class="fl" style="margin-top:2px">Foto de capa (aparece na grade)</label>
+        <div class="padd" onclick="pickAlbumCover('${sid}',${ji})" style="height:70px;border-radius:2px;overflow:hidden;font-size:12px">
+          ${item.cover?`<img src="${item.cover}" style="width:100%;height:100%;object-fit:cover">`:'+ Adicionar capa'}
+        </div>
+        ${item.cover?`<button class="sa red" onclick="updAlbumItem('${sid}',${ji},'cover',null);rebuildSecBody('${sid}');render()" style="margin-top:2px">✕ Remover capa</button>`:''}
+        <label class="fl" style="margin-top:4px">Fotos do álbum (${(item.photos||[]).length} — clique para abrir lightbox)</label>
+        <div class="pg" id="albpg-${sid}-${ji}">
+          ${(item.photos||[]).map((ph,pi)=>`
+            <div class="pt" draggable="true" ondragstart="pgDragStart(event,'${sid}','album',${pi},${ji})" ondragover="pgDragOver(event)" ondrop="pgDrop(event,'${sid}','album',${pi},${ji})" ondragend="pgDragEnd(event)"><img src="${ph}" loading="lazy"><button class="px" onclick="remAlbumPhoto('${sid}',${ji},${pi})">×</button></div>`).join('')}
+          <div class="padd" onclick="pickAlbumPhotos('${sid}',${ji})">+</div>
+        </div>
+      </div>`).join('')}
+    <button class="sa" onclick="addAlbumItem('${sid}')" style="align-self:flex-start;margin-top:4px">+ Adicionar álbum</button>`
+
+  if(s.type==='divider') return `
+    <div class="fg"><label class="fl">Estilo</label>
+      <select class="fi" onchange="upd('${sid}','style',this.value)">
+        <option value="line"${d.style==='line'?' selected':''}>Linha fina</option>
+        <option value="space"${d.style==='space'?' selected':''}>Espaço em branco</option>
+        <option value="thick"${d.style==='thick'?' selected':''}>Linha grossa</option>
+      </select>
+    </div>`
+
+  return `<p style="font-size:11px;color:#444">Seção ${s.type}</p>`
+}
+
+function toggleSec(sid){
+  const body=document.getElementById('sb-'+sid)
+  const tog=document.getElementById('st-'+sid)
+  if(!body) return
+  const isOpen=body.classList.toggle('open')
+  if(tog) tog.textContent=isOpen?'▾':'▸'
+  if(isOpen) openSecs.add(sid); else openSecs.delete(sid)
+}
+
+function toggleVis(sid){
+  const s=byId(sid); if(!s) return
+  s.visible=!s.visible
+  buildSecs(); render()
+}
+
+function moveSec(sid, dir){
+  const i=idxOf(sid); const j=i+dir
+  if(j<0||j>=sections.length) return
+  ;[sections[i],sections[j]]=[sections[j],sections[i]]
+  buildSecs(); render()
+}
+
+function dupSec(sid){
+  const s=byId(sid); if(!s) return
+  const copy=JSON.parse(JSON.stringify(s))
+  copy.id=uid(); copy.name+=' (cópia)'
+  const i=idxOf(sid)
+  sections.splice(i+1,0,copy)
+  buildSecs(); render()
+}
+
+function delSec(sid){
+  if(!confirm('Remover esta seção?')) return
+  const i=idxOf(sid); if(i<0) return
+  sections.splice(i,1)
+  openSecs.delete(sid)
+  buildSecs(); render()
+}
+
+function addAlbumItem(sid){
+  const s=byId(sid); if(!s)return
+  s.data.items.push({name:'Novo Álbum',cover:null,photos:[]})
+  rebuildSecBody(sid); render()
+}
+function remAlbumItem(sid,ji){
+  const s=byId(sid); if(!s)return
+  s.data.items.splice(ji,1)
+  rebuildSecBody(sid); render()
+}
+function updAlbumItem(sid,ji,key,val){
+  const s=byId(sid); if(!s)return
+  s.data.items[ji][key]=val
+  if(key!=='name') rebuildSecBody(sid)
+  render()
+}
+
+
+// ── Compressão automática de imagens ──
+function compressImg(file, maxW, quality, cb){
+  var reader = new FileReader()
+  reader.onload = function(e){
+    var img = new Image()
+    img.onload = function(){
+      var w = img.width, h = img.height
+      // Limit max dimension to 1200px for web
+      var ratio = Math.min(maxW/w, maxW/h, 1)
+      var nw = Math.round(w*ratio), nh = Math.round(h*ratio)
+      var canvas = document.createElement('canvas')
+      canvas.width = nw; canvas.height = nh
+      var ctx = canvas.getContext('2d')
+      // Enable image smoothing for better quality
+      ctx.imageSmoothingEnabled = true
+      ctx.imageSmoothingQuality = 'high'
+      ctx.drawImage(img, 0, 0, nw, nh)
+      // Try progressive compression until size is acceptable
+      var q = quality
+      var result = canvas.toDataURL('image/jpeg', q)
+      // If still too large (>300KB), compress more
+      while(result.length > 300000 && q > 0.3){
+        q -= 0.1
+        result = canvas.toDataURL('image/jpeg', q)
+      }
+      cb(result)
+    }
+    img.src = e.target.result
+  }
+  reader.readAsDataURL(file)
+}
+function pickAlbumPhotos(sid,ji){
+  const inp=document.createElement('input')
+  inp.type='file';inp.accept='image/*';inp.multiple=true
+  inp.onchange=e=>{
+    const files=Array.from(e.target.files);let done=0
+    showMsg('⏳ Comprimindo '+files.length+' foto(s)...')
+    files.forEach(f=>{
+      compressImg(f,1200,0.75,function(compressed){
+        const s=byId(sid);if(!s)return
+        if(!s.data.items[ji].photos)s.data.items[ji].photos=[]
+        s.data.items[ji].photos.push(compressed)
+        done++
+        if(done===files.length){rebuildSecBody(sid);render();showMsg('✓ '+done+' foto(s) adicionada(s)')}
+      })
+    })
+  }
+  inp.click()
+}
+
+function remAlbumPhoto(sid,ji,pi){
+  const s=byId(sid);if(!s)return
+  s.data.items[ji].photos.splice(pi,1)
+  rebuildSecBody(sid);render()
+}
+
+function pickAlbumCover(sid,ji){
+  const inp=document.createElement('input')
+  inp.type='file'; inp.accept='image/*'
+  inp.onchange=e=>{
+    const r=new FileReader()
+    r.onload=ev=>{
+      const s=byId(sid); if(!s)return
+      s.data.items[ji].cover=ev.target.result
+      rebuildSecBody(sid); render()
+    }
+    r.readAsDataURL(e.target.files[0])
+  }
+  inp.click()
+}
+
+function pickAlbumPhotos(sid, ji){
+  const inp=document.createElement('input')
+  inp.type='file'; inp.accept='image/*'; inp.multiple=true
+  inp.onchange=e=>{
+    const files=Array.from(e.target.files); let done=0
+    files.forEach(f=>{
+      const r=new FileReader()
+      r.onload=ev=>{
+        const s=byId(sid); if(!s)return
+        if(!s.data.items[ji].photos) s.data.items[ji].photos=[]
+        s.data.items[ji].photos.push(ev.target.result)
+        done++
+        if(done===files.length){rebuildSecBody(sid);render()}
+      }
+      r.readAsDataURL(f)
+    })
+  }
+  inp.click()
+}
+function remAlbumPhoto(sid,ji,pi){
+  const s=byId(sid); if(!s)return
+  s.data.items[ji].photos.splice(pi,1)
+  rebuildSecBody(sid); render()
+}
+function clearAlbumPhotos(sid,ji){
+  const s=byId(sid); if(!s)return
+  s.data.items[ji].photos=[]
+  rebuildSecBody(sid); render()
+}
+
+function addSec(type){
+  const defaults={
+    hero:      {data:{heroImg:null,stat1n:'5+',stat1l:'Anos',stat2n:'200+',stat2l:'Projetos',desc:'Frase de impacto aqui.'}},
+    about:     {data:{tagline:'Sua tagline aqui.',text:'Texto sobre você...'}},
+    portfolio: {data:{desc:'',layout:'grid',cover:0,photos:[]}},
+    gallery:   {data:{layout:'grid',photos:[]}},
+    text:      {data:{text:'Escreva seu texto aqui...',align:'left'}},
+    services:  {data:{items:[{name:'Serviço 1',desc:'Descrição do serviço'}]}},
+    contact:   {data:{intro:'Tem um projeto em mente?'}},
+    divider:   {data:{style:'line'}},
+    albums:    {data:{cols:3,items:[{name:'Álbum 1',cover:null,photos:[]},{name:'Álbum 2',cover:null,photos:[]},{name:'Álbum 3',cover:null,photos:[]}]}},
+  }
+  const names={hero:'Capa',about:'Sobre mim',portfolio:'Novo Ensaio',gallery:'Galeria',albums:'Álbuns',text:'Bloco de Texto',services:'Serviços',contact:'Contato',divider:'Divisor'}
+  const sid=uid()
+  const s={id:sid,type,name:names[type]||type,visible:true,...defaults[type]}
+  sections.push(s)
+  openSecs.add(sid)
+  buildSecs(); render()
+  setTimeout(()=>document.getElementById('si-'+sid)?.scrollIntoView({behavior:'smooth',block:'nearest'}),80)
+}
+
+// ─────────────────────────────────────────────
+// PHOTO PICKERS
+// ─────────────────────────────────────────────
+function pickPhotos(sid){
+  const inp=document.createElement('input')
+  inp.type='file'; inp.accept='image/*'; inp.multiple=true
+  inp.onchange=e=>{
+    const files=Array.from(e.target.files); let done=0
+    showMsg('⏳ Comprimindo '+files.length+' foto(s)...')
+    files.forEach(f=>{
+      compressImg(f, 1200, 0.75, function(compressed){
+        const s=byId(sid); if(!s) return
+        if(!s.data.photos) s.data.photos=[]
+        s.data.photos.push(compressed)
+        done++
+        if(done===files.length){rebuildSecBody(sid);render();showMsg('✓ '+done+' foto(s) adicionada(s)')}
+      })
+    })
+  }
+  inp.click()
+}
+
+function pickHero(sid){
+  const inp=document.createElement('input')
+  inp.type='file'; inp.accept='image/*'
+  inp.onchange=e=>{
+    const r=new FileReader()
+    r.onload=ev=>{
+      const s=byId(sid); if(!s) return
+      s.data.heroImg=ev.target.result
+      rebuildSecBody(sid); render()
+    }
+    r.readAsDataURL(e.target.files[0])
+  }
+  inp.click()
+}
+
+// ─────────────────────────────────────────────
+// DRAG REORDER (by sid)
+// ─────────────────────────────────────────────
+let dragSid=null
+function dstart(sid){dragSid=sid}
+function dover(e,sid){e.preventDefault()}
+function ddrop(e,sid){
+  e.preventDefault()
+  if(!dragSid||dragSid===sid) return
+  const fi=idxOf(dragSid),ti=idxOf(sid)
+  if(fi<0||ti<0) return
+  const s=sections.splice(fi,1)[0]
+  sections.splice(ti,0,s)
+  dragSid=null
+  buildSecs(); render()
+}
+
+
+function sendWA(){
+  var num=(document.getElementById('g-wa-num')?.value||'').replace(/\D/g,'')
+  var nome=document.getElementById('g-nome')?.value||'Daniel'
+  if(!num){alert('⚠ Adicione o número do WhatsApp (só números) na aba Dados!\nEx: 5582999999999');return}
+  var sf=document.getElementById('sf')
+  var n=sf?.querySelector('#cf-nome')?.value||''
+  var t=sf?.querySelector('#cf-tel')?.value||''
+  var m=sf?.querySelector('#cf-msg')?.value||''
+  var msg=document.getElementById('g-wa-msg')?.value||'Gostaria de um orçamento.'
+  var txt='Olá '+nome+'! Me chamo '+n+(t?' ('+t+')':'')+'.\n\n'+(m||msg)
+  window.open('https://wa.me/'+num+'?text='+encodeURIComponent(txt),'_blank')
+}
+
+var _albReg={}
+function albOpen(id){
+  var a=_albReg[id]
+  if(!a||!a.photos||!a.photos.length)return
+  lbOpen(a.photos,0,a.name||'')
+}
+// ─────────────────────────────────────────────
+// RENDER
+// ─────────────────────────────────────────────
+function render(){
+  const c=CT
+  const font=document.getElementById('ft')?.value||c.ft
+  const nome=g('nome'),sob=g('sob'),esp=g('esp')
+  const email=g('email'),ig=g('ig'),igUrl=g('ig-url')
+  const wa=g('wa'),waNum=g('wa-num'),waMsg=g('wa-msg'),loc=g('loc')
+
+  const navSecs=sections.filter(s=>s.visible&&['about','portfolio','gallery','services','contact'].includes(s.type))
+  const navLinks=navSecs.slice(0,4).map(s=>`<a href="#sec-${s.id}" style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:${c.i2};text-decoration:none">${s.name}</a>`).join('')
+
+  function layoutPhotos(d){
+    if(!d.photos||!d.photos.length) return `<div style="height:120px;background:${c.b2};display:flex;align-items:center;justify-content:center;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:${c.i2}">Adicione fotos no editor</div>`
+    const im=(ph,h)=>`<div style="overflow:hidden;height:${h};background:${c.b2}"><img src="${ph}" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.5s" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"></div>`
+    if(d.layout==='row') return `<div style="display:flex;gap:4px;overflow-x:auto;padding-bottom:6px">${d.photos.map(ph=>`<div style="flex:0 0 280px;height:210px;overflow:hidden">${im(ph,'210px')}</div>`).join('')}</div>`
+    if(d.layout==='masonry') return `<div style="columns:3;gap:4px">${d.photos.map(ph=>`<div style="break-inside:avoid;margin-bottom:4px">${im(ph,'auto')}</div>`).join('')}</div>`
+    if(d.layout==='duo') return `<div style="display:grid;grid-template-columns:1fr 1fr;gap:4px">${d.photos.map(ph=>`<div style="aspect-ratio:4/3;overflow:hidden">${im(ph,'100%')}</div>`).join('')}</div>`
+    if(d.layout==='full') return d.photos.map(ph=>`<div style="width:100%;height:500px;overflow:hidden;margin-bottom:4px">${im(ph,'500px')}</div>`).join('')
+    if(d.layout==='featured'){
+      const ci=d.cover||0;const cph=d.photos[ci];const rest=d.photos.filter((_,pi)=>pi!==ci)
+      const rh=Math.round(320/Math.min(rest.length||1,4))-2
+      return `<div style="display:grid;grid-template-columns:2fr 1fr;gap:4px"><div style="overflow:hidden;grid-row:span 2;min-height:320px">${im(cph,'100%')}</div>${rest.slice(0,4).map(ph=>`<div style="overflow:hidden;height:${rh}px">${im(ph,'100%')}</div>`).join('')}</div>`
+    }
+    return `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:4px">${d.photos.map(ph=>`<div style="aspect-ratio:1;overflow:hidden">${im(ph,'100%')}</div>`).join('')}</div>`
+  }
+
+  function renderSec(s){
+    if(!s.visible) return ''
+    const d=s.data
+    const hdr=(num,title)=>`<div style="display:flex;align-items:baseline;gap:1.5rem;margin-bottom:3rem;padding-bottom:1.25rem;border-bottom:1px solid ${c.ln}"><span style="font-size:11px;letter-spacing:0.15em;color:${c.i2}">${num}</span><h2 style="font-family:${font};font-size:clamp(1.8rem,3vw,2.8rem);font-weight:300;font-style:italic;color:${c.ink}">${title}</h2></div>`
+    const n=String(sections.filter(x=>x.visible).indexOf(s)+1).padStart(2,'0')
+
+    if(s.type==='hero'){
+      const hi=d.heroImg
+      return `<div id="sec-${s.id}" style="display:grid;grid-template-columns:1fr 1fr;min-height:90vh">
+        <div style="display:flex;flex-direction:column;justify-content:flex-end;padding:4rem 3rem;border-right:1px solid ${c.ln};background:${c.bg}">
+          <p style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:${c.i2};margin-bottom:2rem">${esp}</p>
+          <h1 style="font-family:${font};font-size:clamp(3rem,6vw,6rem);font-weight:300;line-height:1.02;color:${c.ink};letter-spacing:-0.01em">${nome}<br><em style="font-style:italic">${sob}</em></h1>
+          <p style="margin-top:2rem;font-size:14px;color:${c.i2};line-height:1.9;max-width:380px">${d.desc||''}</p>
+          <div style="display:flex;gap:1rem;margin-top:2.5rem">
+            <a href="#" onclick="var t=sections.find(function(s){return s.visible&&(s.type==='albums'||s.type==='portfolio')});if(t){var el=document.getElementById('sec-'+t.id);if(el)el.scrollIntoView({behavior:'smooth'});}return false;" style="background:${c.ac};color:${c.bg};padding:0.8rem 2rem;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;display:inline-block">Ver trabalhos</a>
+            <a href="#" onclick="var t=sections.find(function(s){return s.visible&&s.type==='contact'});if(t){var el=document.getElementById('sec-'+t.id);if(el)el.scrollIntoView({behavior:'smooth'});}return false;" style="background:transparent;color:${c.ink};padding:0.8rem 2rem;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;border:1px solid ${c.ln};text-decoration:none;display:inline-block">Orçamento</a>
+          </div>
+        </div>
+        <div style="${hi?`background:url('${hi}') center/cover`:`background:${c.b2}`};display:flex;flex-direction:column;position:relative">
+          ${!hi?`<div style="flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:0.75rem;color:${c.i2};border-bottom:1px solid ${c.ln}">
+            <svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+              <rect x="6" y="18" width="60" height="42" rx="5" stroke="${c.i2}" stroke-width="1.5" opacity="0.4"/>
+              <circle cx="36" cy="39" r="13" stroke="${c.i2}" stroke-width="1.5" opacity="0.4"/>
+              <circle cx="36" cy="39" r="7" stroke="${c.i2}" stroke-width="1.2" opacity="0.3"/>
+              <path d="M24 18l5-9h14l5 9" stroke="${c.i2}" stroke-width="1.5" stroke-linejoin="round" opacity="0.4"/>
+              <circle cx="58" cy="27" r="3.5" fill="${c.i2}" opacity="0.25"/>
+              <path d="M14 30h5" stroke="${c.i2}" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+              <circle cx="36" cy="39" r="3" fill="${c.i2}" opacity="0.15"/>
+            </svg>
+            <span style="font-size:11px;letter-spacing:.15em;text-transform:uppercase;margin-top:0.5rem;opacity:0.35">Adicione sua foto de capa</span>
+          </div>`:''}
+          <div style="display:grid;grid-template-columns:1fr 1fr;${hi?'position:absolute;bottom:0;left:0;right:0':''}">
+            <div style="padding:1.5rem 2rem;border-right:1px solid ${hi?'rgba(255,255,255,0.2)':c.ln};background:${hi?'rgba(0,0,0,0.5)':c.b2}">
+              <div style="font-family:${font};font-size:2rem;font-weight:300;color:${hi?'#fff':c.ink}">${d.stat1n||'5+'}</div>
+              <div style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:${hi?'rgba(255,255,255,0.6)':c.i2};margin-top:.25rem">${d.stat1l||'Anos'}</div>
+            </div>
+            <div style="padding:1.5rem 2rem;background:${hi?'rgba(0,0,0,0.5)':c.b2}">
+              <div style="font-family:${font};font-size:2rem;font-weight:300;color:${hi?'#fff':c.ink}">${d.stat2n||'200+'}</div>
+              <div style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:${hi?'rgba(255,255,255,0.6)':c.i2};margin-top:.25rem">${d.stat2l||'Projetos'}</div>
+            </div>
+          </div>
+        </div>
+      </div>`
+    }
+
+    if(s.type==='about') return `<section id="sec-${s.id}" style="background:${c.bg};padding:4.5rem 3rem"><div style="max-width:1200px;margin:0 auto">
+      <div style="display:grid;grid-template-columns:1fr 2fr;gap:4rem;align-items:start">
+        <div>
+          <p style="font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:${c.i2};margin-bottom:.75rem">Sobre</p>
+          <p style="font-family:${font};font-size:1.5rem;font-weight:300;font-style:italic;line-height:1.4;color:${c.ink}">${d.tagline||''}</p>
+        </div>
+        <div><p style="font-size:15px;color:${c.i2};line-height:1.9">${(d.text||'').split('\n').join('<br>')}</p></div>
+      </div>
+    </div></section>`
+
+    if(s.type==='portfolio') return `<section id="sec-${s.id}" style="background:${c.b2};padding:4.5rem 3rem">
+      <div style="max-width:1200px;margin:0 auto">
+        <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid ${c.ln}">
+          <div style="display:flex;align-items:baseline;gap:1.5rem">
+            <span style="font-size:11px;letter-spacing:.15em;color:${c.i2}">${n}</span>
+            <h2 style="font-family:${font};font-size:clamp(1.5rem,2.5vw,2.2rem);font-weight:300;font-style:italic;color:${c.ink}">${s.name}</h2>
+          </div>
+          <span style="font-size:11px;color:${c.i2}">${(d.photos||[]).length} foto${(d.photos||[]).length!==1?'s':''}</span>
+        </div>
+        ${d.desc?`<p style="font-size:14px;color:${c.i2};margin-bottom:1.5rem;line-height:1.8;max-width:600px">${d.desc}</p>`:''}
+        ${layoutPhotos(d)}
+      </div>
+    </section>`
+
+    if(s.type==='gallery') return `<section id="sec-${s.id}" style="background:${c.bg};padding:4.5rem 3rem">
+      <div style="max-width:1200px;margin:0 auto">
+        ${hdr(n,s.name)}${layoutPhotos(d)}
+      </div>
+    </section>`
+
+    if(s.type==='text') return `<section id="sec-${s.id}" style="background:${c.bg};padding:4.5rem 3rem"><div style="max-width:1200px;margin:0 auto">
+      <div style="max-width:700px;${d.align==='center'?'margin:0 auto;text-align:center':d.align==='right'?'margin-left:auto;text-align:right':''}">
+        ${s.name?`<h2 style="font-family:${font};font-size:clamp(1.5rem,2.5vw,2.2rem);font-weight:300;font-style:italic;color:${c.ink};margin-bottom:1.5rem">${s.name}</h2>`:''}
+        <p style="font-size:15px;color:${c.i2};line-height:1.9">${(d.text||'').split('\n').join('<br>')}</p>
+      </div>
+    </div></section>`
+
+    if(s.type==='services') return `<section id="sec-${s.id}" style="background:${c.bg};padding:4.5rem 3rem"><div style="max-width:1200px;margin:0 auto">
+      ${hdr(n,s.name)}
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1px;background:${c.ln};border:1px solid ${c.ln}">
+        ${(d.items||[]).map(item=>`
+          <div style="background:${c.bg};padding:1.75rem;transition:background 0.2s" onmouseover="this.style.background='${c.b2}'" onmouseout="this.style.background='${c.bg}'">
+            <div style="font-size:13px;font-weight:500;color:${c.ink};margin-bottom:.5rem">${item.name}</div>
+            <div style="font-size:12px;color:${c.i2};line-height:1.6">${item.desc}</div>
+          </div>`).join('')}
+      </div>
+    </div></section>`
+
+    if(s.type==='contact') return `<section id="sec-${s.id}" style="background:${c.b2};padding:4.5rem 3rem"><div style="max-width:1200px;margin:0 auto">
+      ${hdr(n,s.name)}
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem">
+        <div style="display:flex;flex-direction:column;gap:1.5rem">
+          <p style="font-size:15px;color:${c.i2};line-height:1.9">${d.intro||''}</p>
+          <div><p style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:${c.i2};margin-bottom:.3rem">Email</p><a href="mailto:${email}" style="font-size:15px;color:${c.ink};text-decoration:none;border-bottom:1px solid ${c.ln}">${email}</a></div>
+          <div><p style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:${c.i2};margin-bottom:.3rem">Instagram</p><a href="${igUrl}" target="_blank" style="font-size:15px;color:${c.ink};text-decoration:none;border-bottom:1px solid ${c.ln}">${ig}</a></div>
+          <div><p style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:${c.i2};margin-bottom:.3rem">WhatsApp</p><a href="https://wa.me/${waNum}?text=${encodeURIComponent(waMsg)}" target="_blank" style="font-size:15px;color:${c.ink};text-decoration:none;border-bottom:1px solid ${c.ln}">${wa}</a></div>
+          <div><p style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:${c.i2};margin-bottom:.3rem">Localização</p><p style="font-size:15px;color:${c.ink}">${loc}</p></div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:1rem">
+          <input id="cf-nome" placeholder="Seu nome" style="background:${c.bg};border:1px solid ${c.ln};padding:.9rem 1rem;font-size:14px;color:${c.ink};outline:none;width:100%;font-family:'DM Sans',sans-serif">
+          <input id="cf-tel" placeholder="Telefone (opcional)" style="background:${c.bg};border:1px solid ${c.ln};padding:.9rem 1rem;font-size:14px;color:${c.ink};outline:none;width:100%;font-family:'DM Sans',sans-serif">
+          <textarea id="cf-msg" placeholder="Conte sobre seu projeto..." rows="4" style="background:${c.bg};border:1px solid ${c.ln};padding:.9rem 1rem;font-size:14px;color:${c.ink};outline:none;width:100%;resize:none;font-family:'DM Sans',sans-serif"></textarea>
+          <button onclick="sendWA()" style="background:${c.ac};color:${c.bg};border:none;padding:.8rem 2rem;font-size:12px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;font-family:'DM Sans',sans-serif;align-self:flex-start">Enviar pelo WhatsApp</button>
+        </div>
+      </div>
+    </div></section>`
+
+    if(s.type==='albums'){
+      const cols=d.cols||3
+      const items=d.items||[]
+      if(!items.length) return '<section id="sec-'+s.id+'" style="background:'+c.bg+';padding:4.5rem 3rem"><div style="max-width:1200px;margin:0 auto">'+hdr(n,s.name)+'<p style="font-size:13px;color:'+c.i2+';font-style:italic">Adicione álbuns no editor.</p></div></section>'
+      const cards=items.map(function(item,ji){
+        const photos=item.photos||[]
+        const allPhotos=item.cover?[item.cover].concat(photos.filter(function(p){return p!==item.cover})):photos
+        const albId=s.id+'-'+ji
+        _albReg[albId]={photos:allPhotos,name:item.name||''}
+        const coverHtml=item.cover
+          ? '<img src="'+item.cover+'" class="alb-img" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.6s">'
+          : '<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:'+c.i2+';font-size:11px;letter-spacing:.1em;text-transform:uppercase">Sem capa</div>'
+        const countHtml=allPhotos.length>0?'<p style="font-size:10px;letter-spacing:.1em;color:rgba(255,255,255,0.5);text-transform:uppercase;margin-top:3px">'+allPhotos.length+' foto'+(allPhotos.length!==1?'s':'')+'</p>':''
+        const cursor=allPhotos.length>0?'pointer':'default'
+        const click=allPhotos.length>0?' onclick="albOpen(this.dataset.albid)"':''
+        return '<div class="alb-card" data-albid="'+albId+'" style="position:relative;aspect-ratio:3/4;overflow:hidden;background:'+c.b2+';cursor:'+cursor+'"'+click+'>'
+          +coverHtml
+          +'<div class="alb-ov" style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.82) 0%,rgba(0,0,0,0) 65%)">'
+            +'<div style="position:absolute;bottom:0;left:0;right:0;padding:1.25rem 1rem">'
+              +'<p style="font-family:'+font+';font-size:1.05rem;font-weight:300;font-style:italic;color:#fff;line-height:1.3">'+item.name+'</p>'
+              +countHtml
+            +'</div>'
+          +'</div>'
+        +'</div>'
+      }).join('')
+      return '<section id="sec-'+s.id+'" style="background:'+c.bg+';padding:4.5rem 3rem">'
+        +'<div style="max-width:1200px;margin:0 auto">'
+          +hdr(n,s.name)
+          +'<div style="display:grid;grid-template-columns:repeat('+cols+',1fr);gap:6px">'+cards+'</div>'
+        +'</div>'
+      +'</section>'
+    }
+    if(s.type==='divider'){
+      if(d.style==='space') return `<div id="sec-${s.id}" style="height:4rem;background:${c.bg}"></div>`
+      if(d.style==='thick') return `<div id="sec-${s.id}" style="height:4px;background:${c.ln}"></div>`
+      return `<div id="sec-${s.id}" style="padding:0 3rem;background:${c.bg}"><div style="max-width:1200px;margin:0 auto;border-top:1px solid ${c.ln};padding:1.5rem 0"></div></div>`
+    }
+    return ''
+  }
+
+  const html=`
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+#sp *{box-sizing:border-box}
+#sp{font-family:'DM Sans',sans-serif;color:${c.ink};background:${c.bg}}
+#sp a{text-decoration:none}
+</style>
+<div id="sp">
+  <nav style="position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:1.25rem 3rem;background:${c.bg};border-bottom:1px solid ${c.ln}">
+    <span style="font-family:${font};font-size:1.1rem;font-weight:300;color:${c.ink};letter-spacing:0.06em">${nome} <em style="font-style:italic">${sob}</em></span>
+    <div style="display:flex;gap:2.5rem">${navLinks}</div>
+  </nav>
+  ${sections.map(renderSec).join('')}
+  <footer style="border-top:1px solid ${c.ln};padding:2rem 3rem;display:flex;justify-content:space-between;align-items:center;background:${c.bg}">
+    <span style="font-family:${font};font-style:italic;color:${c.i2}">${nome} ${sob}</span>
+    <span style="font-size:11px;letter-spacing:.08em;color:${c.i2}">© 2025 — Todos os direitos reservados</span>
+    <div style="display:flex;gap:2rem">
+      <a href="${igUrl}" target="_blank" style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:${c.i2}">Instagram</a>
+      <a href="https://wa.me/${waNum}" target="_blank" style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:${c.i2}">WhatsApp</a>
+    </div>
+  </footer>
+</div>`
+
+  document.getElementById('sf').innerHTML=html
+  document.getElementById('pvi').textContent=`${nome} ${sob} · ${CT.name||'Custom'} · ${sections.filter(s=>s.visible).length} seções`
+  // Auto-save após cada mudança (debounced 2s)
+  clearTimeout(window._autoSaveTimer)
+  window._autoSaveTimer=setTimeout(()=>{
+    saveProject()
+  },2000)
+}
+
+// ─────────────────────────────────────────────
+// SAVE / LOAD
+// ─────────────────────────────────────────────
+// ── SAVE / LOAD com suporte a fotos grandes ──
+// Salva texto/configurações no localStorage
+// Fotos ficam na memória (sections) — não fechem o editor sem exportar primeiro
+
+
+// ── DRAG & DROP fotos ──
+var _drag={sid:null,type:null,from:null,ji:null}
+function pgDragStart(e,sid,type,from,ji){
+  _drag={sid:sid,type:type,from:from,ji:ji!==undefined?ji:null}
+  e.currentTarget.style.opacity='0.35'
+  e.dataTransfer.effectAllowed='move'
+}
+function pgDragOver(e){
+  e.preventDefault()
+  e.currentTarget.style.boxShadow='0 0 0 2px #c8f356'
+}
+function pgDragEnd(e){
+  e.currentTarget.style.opacity='1'
+  e.currentTarget.style.boxShadow=''
+}
+function pgDrop(e,sid,type,to,ji){
+  e.preventDefault()
+  e.currentTarget.style.boxShadow=''
+  if(_drag.sid!==sid||_drag.type!==type||_drag.from===to)return
+  var s=byId(sid);if(!s)return
+  var from=_drag.from
+  if(type==='portfolio'||type==='gallery'){
+    var arr=s.data.photos
+    var item=arr.splice(from,1)[0];arr.splice(to,0,item)
+    if(type==='portfolio'){
+      if(s.data.cover===from)s.data.cover=to
+      else if(from<to&&s.data.cover>from&&s.data.cover<=to)s.data.cover--
+      else if(from>to&&s.data.cover>=to&&s.data.cover<from)s.data.cover++
+    }
+  }else if(type==='album'){
+    var arr=s.data.items[_drag.ji].photos
+    var item=arr.splice(from,1)[0];arr.splice(to,0,item)
+  }
+  rebuildSecBody(sid);render()
+}
+
+function saveEditorFile(){
+  try{
+    var editorHtml=document.documentElement.outerHTML
+    var snap={
+      sectionsJSON:JSON.stringify(sections),
+      themeCustom:CT,
+      font:document.getElementById("ft")?.value,
+      fields:{}
+    }
+    ;["g-nome","g-sob","g-esp","g-email","g-ig","g-ig-url","g-wa","g-wa-num","g-wa-msg","g-loc"].forEach(function(k){
+      snap.fields[k]=document.getElementById(k)?.value||""
+    })
+    var snapStr=JSON.stringify(snap)
+    var marker=";(function(){try{localStorage.setItem("
+    var startIdx=editorHtml.indexOf(marker)
+    if(startIdx>=0){
+      var endIdx=editorHtml.indexOf(")}catch(e){}})()",startIdx)+16
+      editorHtml=editorHtml.slice(0,startIdx)+marker+"'pf_pro_v2',"+JSON.stringify(snapStr)+editorHtml.slice(endIdx)
+    } else {
+      editorHtml=editorHtml.replace("buildThemes()",";(function(){try{localStorage.setItem('pf_pro_v2',"+JSON.stringify(snapStr)+")}catch(e){}})()" + "\nbuildThemes()")
+    }
+    var blob=new Blob([editorHtml],{type:"text/html"})
+    var a=document.createElement("a")
+    a.href=URL.createObjectURL(blob)
+    a.download="editor-portfolio.html"
+    a.click()
+    showMsg("✓ Editor salvo com todas as fotos!")
+  }catch(e){showMsg("⚠ Erro: "+e.message)}
+}
+
+function loadFromFile(){
+  var inp=document.createElement('input')
+  inp.type='file'
+  inp.accept='.html'
+  inp.onchange=function(e){
+    var file=e.target.files[0]
+    if(!file)return
+    var reader=new FileReader()
+    reader.onload=function(ev){
+      try{
+        var content=ev.target.result
+        // Extract the localStorage snapshot from the file
+        var marker="localStorage.setItem('pf_pro_v2',"
+        var start=content.indexOf(marker)
+        if(start<0){
+          showMsg('⚠ Arquivo não reconhecido')
+          return
+        }
+        start+=marker.length
+        // Find the matching closing paren
+        var depth=0, i=start, inStr=false, strChar='', snap=''
+        while(i<content.length){
+          var ch=content[i]
+          if(!inStr&&(ch==="'"||ch==='"')){inStr=true;strChar=ch;snap+=ch}
+          else if(inStr&&ch===strChar&&content[i-1]!=='\\'){inStr=false;snap+=ch}
+          else if(!inStr&&ch==='(') {depth++;snap+=ch}
+          else if(!inStr&&ch===')'){
+            if(depth===0) break
+            depth--;snap+=ch
+          } else {snap+=ch}
+          i++
+        }
+        // snap is now the JSON string argument - eval it safely
+        var snapStr=JSON.parse(snap)
+        localStorage.setItem('pf_pro_v2', snapStr)
+        loadProject()
+        showMsg('✓ Arquivo carregado com sucesso!')
+      }catch(err){
+        showMsg('⚠ Erro ao carregar: '+err.message)
+        console.error(err)
+      }
+    }
+    reader.readAsText(file)
+  }
+  inp.click()
+}
+function saveProject(){
+  try{
+    // Cria snapshot sem as fotos (muito grandes para localStorage)
+    const sectionsLight = sections.map(s=>{
+      const d = Object.assign({}, s.data)
+      // Remove fotos base64 do save (ficam em memória)
+      if(d.photos) d.photos = d.photos.map((_,i)=>'__photo_'+i)
+      if(d.heroImg) d.heroImg = '__hero__'
+      if(d.items) d.items = d.items.map(item=>{
+        const ni = Object.assign({},item)
+        if(ni.photos) ni.photos = ni.photos.map((_,i)=>'__photo_'+i)
+        if(ni.cover) ni.cover = '__cover__'
+        return ni
+      })
+      return Object.assign({},s,{data:d})
+    })
+    const snap={
+      sectionsLight,
+      sectionsJSON: JSON.stringify(sections), // tenta salvar completo
+      themeCustom:CT,
+      font:document.getElementById('ft')?.value,
+      fields:{}
+    }
+    ;['g-nome','g-sob','g-esp','g-email','g-ig','g-ig-url','g-wa','g-wa-num','g-wa-msg','g-loc'].forEach(k=>{
+      snap.fields[k]=document.getElementById(k)?.value||''
+    })
+    // Tenta salvar completo primeiro
+    try{
+      localStorage.setItem('pf_pro_v2', JSON.stringify(snap))
+      showMsg('✓ Salvo! ('+Math.round(JSON.stringify(snap).length/1024)+'KB)')
+    }catch(e2){
+      // Se falhou (limite excedido), salva sem fotos
+      delete snap.sectionsJSON
+      localStorage.setItem('pf_pro_v2', JSON.stringify(snap))
+      showMsg('✓ Salvo sem fotos (muito grandes). Exporte antes de fechar!')
+    }
+  }catch(e){showMsg('⚠ Erro ao salvar: '+e.message)}
+}
+
+
+function loadFromFile(){
+  var inp=document.createElement('input')
+  inp.type='file'
+  inp.accept='.html'
+  inp.onchange=function(e){
+    var file=e.target.files[0]
+    if(!file)return
+    showMsg('⏳ Carregando arquivo...')
+    var reader=new FileReader()
+    reader.onload=function(ev){
+      try{
+        var fileHtml=ev.target.result
+        // Extract the localStorage snapshot from the file
+        var marker=";(function(){try{localStorage.setItem("
+        var startIdx=fileHtml.indexOf(marker)
+        if(startIdx<0){
+          // Try old format
+          showMsg('⚠ Arquivo não reconhecido')
+          return
+        }
+        // Find the JSON string inside the setItem call
+        var afterMarker=fileHtml.slice(startIdx+marker.length)
+        // Skip 'pf_pro_v2', 
+        var jsonStart=afterMarker.indexOf(',')
+        if(jsonStart<0){showMsg('⚠ Formato inválido');return}
+        var jsonStr=afterMarker.slice(jsonStart+1)
+        // Find end of JSON (before )}catch)
+        var jsonEnd=jsonStr.indexOf(')}catch(e)')
+        if(jsonEnd<0){showMsg('⚠ Formato inválido');return}
+        jsonStr=jsonStr.slice(0,jsonEnd)
+        // Parse outer JSON string
+        var snap=JSON.parse(JSON.parse(jsonStr))
+        // Load into editor
+        if(snap.sectionsJSON){
+          try{sections=JSON.parse(snap.sectionsJSON)}catch(e){}
+        }
+        if(snap.themeCustom){
+          CT=snap.themeCustom
+          ;['bg','b2','ink','i2','ln','ac'].forEach(function(k){
+            if(document.getElementById('c-'+k))document.getElementById('c-'+k).value=CT[k]||''
+            if(document.getElementById('cv-'+k))document.getElementById('cv-'+k).textContent=CT[k]||''
+          })
+        }
+        if(snap.font)document.getElementById('ft').value=snap.font
+        Object.entries(snap.fields||{}).forEach(function(e){
+          var el=document.getElementById(e[0]);if(el)el.value=e[1]
+        })
+        document.querySelectorAll('.tbtn').forEach(function(b){b.classList.remove('on')})
+        document.getElementById('tb-'+(CT.id||''))?.classList.add('on')
+        buildSecs();render()
+        showMsg('✓ Arquivo carregado com sucesso!')
+      }catch(err){
+        showMsg('⚠ Erro ao carregar: '+err.message)
+        console.error(err)
+      }
+    }
+    reader.readAsText(file)
+  }
+  inp.click()
+}
+function loadProject(){
+  try{
+    const raw=localStorage.getItem('pf_pro_v2')
+    if(!raw){showMsg('Nenhum save encontrado.');return}
+    const snap=JSON.parse(raw)
+    // Usa sectionsJSON (com fotos) se disponível, senão usa sectionsLight
+    if(snap.sectionsJSON){
+      try{
+        sections=JSON.parse(snap.sectionsJSON)
+      }catch(e){
+        sections=snap.sectionsLight||snap.sections||sections
+      }
+    } else {
+      sections=snap.sectionsLight||snap.sections||sections
+    }
+    CT=snap.themeCustom||THEMES[0]
+    ;['bg','b2','ink','i2','ln','ac'].forEach(k=>{
+      if(document.getElementById('c-'+k)) document.getElementById('c-'+k).value=CT[k]||''
+      if(document.getElementById('cv-'+k)) document.getElementById('cv-'+k).textContent=CT[k]||''
+    })
+    if(snap.font) document.getElementById('ft').value=snap.font
+    Object.entries(snap.fields||{}).forEach(([k,val])=>{
+      const el=document.getElementById(k); if(el) el.value=val
+    })
+    document.querySelectorAll('.tbtn').forEach(b=>b.classList.remove('on'))
+    document.getElementById('tb-'+(CT.id||''))?.classList.add('on')
+    buildSecs(); render()
+    showMsg('✓ Projeto carregado!')
+  }catch(e){showMsg('⚠ Erro ao carregar: '+e.message)}
+}
+
+function showMsg(msg){
+  const el=document.getElementById('save-msg'); if(!el)return
+  el.textContent=msg; el.style.color='#8f8'
+  setTimeout(()=>{el.textContent='Portfólio completo e editável';el.style.color='#444'},3000)
+}
+
+// ─────────────────────────────────────────────
+// EXPORT — builds from state
+// ─────────────────────────────────────────────
+function exportSite(){
+  const c=CT
+  const font=document.getElementById('ft')?.value||c.ft
+  const nome=g('nome'),sob=g('sob'),esp=g('esp')
+  const email=g('email'),ig=g('ig'),igUrl=g('ig-url')
+  const wa=g('wa'),waNum=g('wa-num'),waMsg=g('wa-msg'),loc=g('loc')
+
+  const navSecs=sections.filter(s=>s.visible&&['about','portfolio','gallery','services','contact'].includes(s.type))
+  const navLinks=navSecs.slice(0,4).map(s=>`<a href="#sec-${s.id}" style="font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:${c.i2};text-decoration:none">${s.name}</a>`).join('')
+
+  function lp(d){
+    if(!d.photos||!d.photos.length) return ''
+    const im=(ph,h)=>`<div style="overflow:hidden;height:${h};background:${c.b2}"><img src="${ph}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.5s" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"></div>`
+    if(d.layout==='row') return `<div style="display:flex;gap:4px;overflow-x:auto;padding-bottom:6px">${d.photos.map(ph=>`<div style="flex:0 0 280px;height:210px;overflow:hidden">${im(ph,'210px')}</div>`).join('')}</div>`
+    if(d.layout==='masonry') return `<div style="columns:3;gap:4px">${d.photos.map(ph=>`<div style="break-inside:avoid;margin-bottom:4px">${im(ph,'auto')}</div>`).join('')}</div>`
+    if(d.layout==='duo') return `<div style="display:grid;grid-template-columns:1fr 1fr;gap:4px">${d.photos.map(ph=>`<div style="aspect-ratio:4/3;overflow:hidden">${im(ph,'100%')}</div>`).join('')}</div>`
+    if(d.layout==='full') return d.photos.map(ph=>`<div style="width:100%;height:500px;overflow:hidden;margin-bottom:4px">${im(ph,'500px')}</div>`).join('')
+    if(d.layout==='featured'){
+      const ci=d.cover||0,cph=d.photos[ci],rest=d.photos.filter((_,pi)=>pi!==ci)
+      const rh=Math.round(320/Math.min(rest.length||1,4))-2
+      return `<div style="display:grid;grid-template-columns:2fr 1fr;gap:4px"><div style="overflow:hidden;grid-row:span 2;min-height:320px">${im(cph,'100%')}</div>${rest.slice(0,4).map(ph=>`<div style="overflow:hidden;height:${rh}px">${im(ph,'100%')}</div>`).join('')}</div>`
+    }
+    return `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:4px">${d.photos.map(ph=>`<div style="aspect-ratio:1;overflow:hidden">${im(ph,'100%')}</div>`).join('')}</div>`
+  }
+
+  function rs(s){
+    if(!s.visible) return ''
+    const d=s.data
+    const hdr=(num,title)=>`<div class="rv" style="display:flex;align-items:baseline;gap:1.5rem;margin-bottom:3rem;padding-bottom:1.25rem;border-bottom:1px solid ${c.ln}"><span style="font-size:11px;letter-spacing:0.15em;color:${c.i2}">${num}</span><h2 style="font-family:${font};font-size:clamp(1.8rem,3vw,2.8rem);font-weight:300;font-style:italic;color:${c.ink}">${title}</h2></div>`
+    const n=String(sections.filter(x=>x.visible).indexOf(s)+1).padStart(2,'0')
+
+    if(s.type==='hero'){
+      const hi=d.heroImg
+      return `<div id="sec-${s.id}" style="display:grid;grid-template-columns:1fr 1fr;min-height:90vh">
+        <div style="display:flex;flex-direction:column;justify-content:flex-end;padding:4rem 3rem;border-right:1px solid ${c.ln};background:${c.bg}">
+          <p style="font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:${c.i2};margin-bottom:2rem">${esp}</p>
+          <h1 style="font-family:${font};font-size:clamp(3rem,6vw,6rem);font-weight:300;line-height:1.02;color:${c.ink};letter-spacing:-0.01em">${nome}<br><em style="font-style:italic">${sob}</em></h1>
+          <p style="margin-top:2rem;font-size:14px;color:${c.i2};line-height:1.9;max-width:380px">${d.desc||''}</p>
+          <div style="display:flex;gap:1rem;margin-top:2.5rem">
+            <a href="#${albumSecId}" style="background:${c.ac};color:${c.bg};padding:0.8rem 2rem;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;display:inline-block">Ver trabalhos</a>
+            <a href="#${contactSecId}" style="background:transparent;color:${c.ink};padding:0.8rem 2rem;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;border:1px solid ${c.ln};text-decoration:none;display:inline-block">Orçamento</a>
+          </div>
+        </div>
+        <div style="${hi?`background:url('${hi}') center/cover`:`background:${c.b2}`};display:flex;flex-direction:column;position:relative">
+          ${!hi?`<div style="flex:1;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:0.75rem;border-bottom:1px solid ${c.ln}">
+            <svg width="72" height="72" viewBox="0 0 72 72" fill="none"><rect x="6" y="18" width="60" height="42" rx="5" stroke="${c.i2}" stroke-width="1.5" opacity="0.4"/><circle cx="36" cy="39" r="13" stroke="${c.i2}" stroke-width="1.5" opacity="0.4"/><circle cx="36" cy="39" r="7" stroke="${c.i2}" stroke-width="1.2" opacity="0.3"/><path d="M24 18l5-9h14l5 9" stroke="${c.i2}" stroke-width="1.5" stroke-linejoin="round" opacity="0.4"/><circle cx="58" cy="27" r="3.5" fill="${c.i2}" opacity="0.25"/><path d="M14 30h5" stroke="${c.i2}" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/></svg>
+            <span style="font-size:11px;letter-spacing:.15em;text-transform:uppercase;opacity:0.35;color:${c.i2}">Adicione sua foto de capa</span>
+          </div>`:''}
+          <div style="display:grid;grid-template-columns:1fr 1fr;${hi?'position:absolute;bottom:0;left:0;right:0':''}">
+            <div style="padding:1.5rem 2rem;border-right:1px solid ${hi?'rgba(255,255,255,0.2)':c.ln};background:${hi?'rgba(0,0,0,0.5)':c.b2}">
+              <div style="font-family:${font};font-size:2rem;font-weight:300;color:${hi?'#fff':c.ink}">${d.stat1n||'5+'}</div>
+              <div style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:${hi?'rgba(255,255,255,0.6)':c.i2};margin-top:.25rem">${d.stat1l||'Anos'}</div>
+            </div>
+            <div style="padding:1.5rem 2rem;background:${hi?'rgba(0,0,0,0.5)':c.b2}">
+              <div style="font-family:${font};font-size:2rem;font-weight:300;color:${hi?'#fff':c.ink}">${d.stat2n||'200+'}</div>
+              <div style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:${hi?'rgba(255,255,255,0.6)':c.i2};margin-top:.25rem">${d.stat2l||'Projetos'}</div>
+            </div>
+          </div>
+        </div>
+      </div>`
+    }
+    if(s.type==='about') return `<section id="sec-${s.id}" style="background:${c.bg};padding:4.5rem 3rem"><div style="max-width:1200px;margin:0 auto"><div class="rv" style="display:grid;grid-template-columns:1fr 2fr;gap:4rem;align-items:start"><div><p style="font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:${c.i2};margin-bottom:.75rem">Sobre</p><p style="font-family:${font};font-size:1.5rem;font-weight:300;font-style:italic;line-height:1.4;color:${c.ink}">${d.tagline||''}</p></div><div><p style="font-size:15px;color:${c.i2};line-height:1.9">${(d.text||'').split('\n').join('<br>')}</p></div></div></div></section>`
+    if(s.type==='portfolio') return `<section id="sec-${s.id}" style="background:${c.b2};padding:4.5rem 3rem"><div style="max-width:1200px;margin:0 auto"><div class="rv" style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:1px solid ${c.ln}"><div style="display:flex;align-items:baseline;gap:1.5rem"><span style="font-size:11px;letter-spacing:.15em;color:${c.i2}">${n}</span><h2 style="font-family:${font};font-size:clamp(1.5rem,2.5vw,2.2rem);font-weight:300;font-style:italic;color:${c.ink}">${s.name}</h2></div><span style="font-size:11px;color:${c.i2}">${(d.photos||[]).length} foto${(d.photos||[]).length!==1?'s':''}</span></div>${d.desc?`<p class="rv" style="font-size:14px;color:${c.i2};margin-bottom:1.5rem;line-height:1.8;max-width:600px">${d.desc}</p>`:''}<div class="rv">${lp(d)}</div></div></section>`
+    if(s.type==='gallery') return `<section id="sec-${s.id}" style="background:${c.bg};padding:4.5rem 3rem"><div style="max-width:1200px;margin:0 auto">${hdr(n,s.name)}<div class="rv">${lp(d)}</div></div></section>`
+    if(s.type==='text') return `<section id="sec-${s.id}" style="background:${c.bg};padding:4.5rem 3rem"><div style="max-width:1200px;margin:0 auto"><div class="rv" style="max-width:700px;${d.align==='center'?'margin:0 auto;text-align:center':d.align==='right'?'margin-left:auto;text-align:right':''}">${s.name?`<h2 style="font-family:${font};font-size:clamp(1.5rem,2.5vw,2.2rem);font-weight:300;font-style:italic;color:${c.ink};margin-bottom:1.5rem">${s.name}</h2>`:''}<p style="font-size:15px;color:${c.i2};line-height:1.9">${(d.text||'').split('\n').join('<br>')}</p></div></div></section>`
+    if(s.type==='services') return `<section id="sec-${s.id}" style="background:${c.bg};padding:4.5rem 3rem"><div style="max-width:1200px;margin:0 auto">${hdr(n,s.name)}<div class="rv" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1px;background:${c.ln};border:1px solid ${c.ln}">${(d.items||[]).map(item=>`<div style="background:${c.bg};padding:1.75rem;transition:background 0.2s" onmouseover="this.style.background='${c.b2}'" onmouseout="this.style.background='${c.bg}'"><div style="font-size:13px;font-weight:500;color:${c.ink};margin-bottom:.5rem">${item.name}</div><div style="font-size:12px;color:${c.i2};line-height:1.6">${item.desc}</div></div>`).join('')}</div></div></section>`
+    if(s.type==='contact') return `<section id="sec-${s.id}" style="background:${c.b2};padding:4.5rem 3rem"><div style="max-width:1200px;margin:0 auto">${hdr(n,s.name)}<div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem"><div class="rv" style="display:flex;flex-direction:column;gap:1.5rem"><p style="font-size:15px;color:${c.i2};line-height:1.9">${d.intro||''}</p><div><p style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:${c.i2};margin-bottom:.3rem">Email</p><a href="mailto:${email}" style="font-size:15px;color:${c.ink};text-decoration:none;border-bottom:1px solid ${c.ln}">${email}</a></div><div><p style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:${c.i2};margin-bottom:.3rem">Instagram</p><a href="${igUrl}" target="_blank" style="font-size:15px;color:${c.ink};text-decoration:none;border-bottom:1px solid ${c.ln}">${ig}</a></div><div><p style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:${c.i2};margin-bottom:.3rem">WhatsApp</p><a href="https://wa.me/${waNum}?text=${encodeURIComponent(waMsg)}" target="_blank" style="font-size:15px;color:${c.ink};text-decoration:none;border-bottom:1px solid ${c.ln}">${wa}</a></div><div><p style="font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:${c.i2};margin-bottom:.3rem">Localização</p><p style="font-size:15px;color:${c.ink}">${loc}</p></div></div><div class="rv" style="display:flex;flex-direction:column;gap:1rem"><input id="cf-nome" placeholder="Seu nome" style="background:${c.bg};border:1px solid ${c.ln};padding:.9rem 1rem;font-size:14px;color:${c.ink};outline:none;width:100%;font-family:'DM Sans',sans-serif"><input id="cf-tel" placeholder="Telefone (opcional)" style="background:${c.bg};border:1px solid ${c.ln};padding:.9rem 1rem;font-size:14px;color:${c.ink};outline:none;width:100%;font-family:'DM Sans',sans-serif"><textarea id="cf-msg" placeholder="Conte sobre seu projeto..." rows="4" style="background:${c.bg};border:1px solid ${c.ln};padding:.9rem 1rem;font-size:14px;color:${c.ink};outline:none;width:100%;resize:none;font-family:'DM Sans',sans-serif"></textarea><button data-wanum="${waNum}" data-waname="${nome}" onclick="var btn=this;var num=btn.dataset.wanum;var wnm=btn.dataset.waname||'';if(!num){alert('Número do WhatsApp não configurado.');return;}var n=document.getElementById('cf-nome').value||'';var t=document.getElementById('cf-tel').value||'';var m=document.getElementById('cf-msg').value||'';var txt='Olá '+wnm+'! Me chamo '+n+(t?' ('+t+')':'')+'.\n\n'+(m||'Gostaria de um orçamento.');window.open('https://wa.me/'+num+'?text='+encodeURIComponent(txt),'_blank')" style="background:${c.ac};color:${c.bg};border:none;padding:.8rem 2rem;font-size:12px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;font-family:'DM Sans',sans-serif;align-self:flex-start">Enviar pelo WhatsApp</button></div></div></div></section>`
+    if(s.type==='divider'){
+      if(d.style==='space') return `<div id="sec-${s.id}" style="height:4rem;background:${c.bg}"></div>`
+      if(d.style==='thick') return `<div id="sec-${s.id}" style="height:4px;background:${c.ln}"></div>`
+      return `<div id="sec-${s.id}" style="padding:0 3rem;background:${c.bg}"><div style="max-width:1200px;margin:0 auto;border-top:1px solid ${c.ln};padding:1.5rem 0"></div></div>`
+    }
+    if(s.type==='albums'){
+      const cols=d.cols||3
+      const items=d.items||[]
+      if(!items.length) return ''
+      const cards=items.map(function(item,ji){
+        const photos=item.photos||[]
+        const allPhotos=item.cover?[item.cover].concat(photos.filter(function(p){return p!==item.cover})):photos
+        const albId='alb-'+s.id+'-'+ji
+        const coverHtml=item.cover
+          ? '<img src="'+item.cover+'" loading="lazy" class="alb-img" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.6s">'
+          : '<div style="width:100%;height:100%;background:'+c.b2+'"></div>'
+        const countHtml=allPhotos.length>0?'<p style="font-size:10px;letter-spacing:.1em;color:rgba(255,255,255,0.5);text-transform:uppercase;margin-top:3px">'+allPhotos.length+' foto'+(allPhotos.length!==1?'s':'')+'</p>':''
+        const cursor=allPhotos.length>0?'pointer':'default'
+        const click=allPhotos.length>0?' onclick="albOpen(this.dataset.albid)"':''
+        return '<div class="alb-card rv" data-albid="'+albId+'" style="position:relative;aspect-ratio:3/4;overflow:hidden;background:'+c.b2+';cursor:'+cursor+'"'+click+'>'
+          +coverHtml
+          +'<div class="alb-ov" style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.82) 0%,rgba(0,0,0,0) 65%)">'
+            +'<div style="position:absolute;bottom:0;left:0;right:0;padding:1.25rem 1rem">'
+              +'<p style="font-family:'+font+';font-size:1.05rem;font-weight:300;font-style:italic;color:#fff;line-height:1.3">'+item.name+'</p>'
+              +countHtml
+            +'</div>'
+          +'</div>'
+        +'</div>'
+      }).join('')
+      return '<section id="sec-'+s.id+'" style="background:'+c.bg+';padding:4.5rem 3rem">'
+        +'<div style="max-width:1200px;margin:0 auto">'
+          +hdr(n,s.name)
+          +'<div style="display:grid;grid-template-columns:repeat('+cols+',1fr);gap:6px">'+cards+'</div>'
+        +'</div>'
+      +'</section>'
+    }
+    return ''
+  }
+
+  // Find section IDs for hero buttons
+  const albumSecId=(sections.find(function(s){return s.visible&&(s.type==='albums'||s.type==='portfolio')})||{id:''}).id
+  const contactSecId=(sections.find(function(s){return s.visible&&s.type==='contact'})||{id:''}).id
+
+  // Build album registry for exported site
+  const albRegEntries=[]
+  sections.forEach(s=>{
+    if(s.type==='albums' && s.visible){
+      ;(s.data.items||[]).forEach((item,ji)=>{
+        const photos=item.photos||[]
+        const allPhotos=item.cover?[item.cover,...photos.filter(p=>p!==item.cover)]:photos
+        const albId='alb-'+s.id+'-'+ji
+        albRegEntries.push('_albReg["'+albId+'"]={photos:'+JSON.stringify(allPhotos)+',name:'+JSON.stringify(item.name||'')+'}')
+      })
+    }
+  })
+  const albRegScript=albRegEntries.length>0?'<scr'+'ipt>var _albReg={};'+albRegEntries.join(';')+';function albOpen(id){var a=_albReg[id];if(a&&a.photos&&a.photos.length)lbOpen(a.photos,0,a.name||"")};<\/script>':''
+
+  const body='<nav style="position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:1.25rem 3rem;background:'+c.bg+';border-bottom:1px solid '+c.ln+'"><span style="font-family:'+font+';font-size:1.1rem;font-weight:300;color:'+c.ink+';letter-spacing:0.06em">'+nome+' <em style="font-style:italic">'+sob+'</em></span><div style="display:flex;gap:2.5rem">'+navLinks+'</div></nav>'+sections.filter(s=>s.visible).map(rs).join('')+'<footer style="border-top:1px solid '+c.ln+';padding:2rem 3rem;display:flex;justify-content:space-between;align-items:center;background:'+c.bg+'"><span style="font-family:'+font+';font-style:italic;color:'+c.i2+'">'+nome+' '+sob+'</span><span style="font-size:11px;letter-spacing:.08em;color:'+c.i2+'">© 2025 — Todos os direitos reservados</span><div style="display:flex;gap:2rem"><a href="'+igUrl+'" target="_blank" style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:'+c.i2+'">Instagram</a><a href="https://wa.me/'+waNum+'" target="_blank" style="font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:'+c.i2+'">WhatsApp</a></div></footer>'
+
+
+
+  const full='<!DOCTYPE html>\n'
+    +'<html lang="pt-BR">\n'
+    +'<head>\n'
+    +'<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
+    +'<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAJTUlEQVR4nO1bW0gU3x//nJnZ0QwkfrqLZBcz0kAtCBNcby+F1FM9BNLlMXqOIgglA6OiHnoohMCwpCSKehF9CLoQEtGLeSUVU0h8qHBdtNXduXz/D3WOO+6OO7O7msH/AweH2TPnfL+f872dMyPD+oJc9GVrJsU6TuJG4URYE1nXYtB0Km2HtMmdTgLWQ/GVSFn+dBDwNxRfiaT1kFKceCMoD6QgR7LMbRTF48GVTslYwEZWHnApn1sCNrryHI7ldEPAv6I8hyN5nRLwrynPkVBuJwEjbcoz9ns6SZLEtRMQEUzTBFH6g72SaO5kZ7QDYwyGYbh+TpKkVAgg2JCw2jKsifIA0NzcjD179sA0TUiSvRcahgFZlvH69Wu0t7eDMQbTNFMSwU1nSndjjBEA6u/vJzdob28nAKQoSqoyxMDOBRyvvizLYIzFNU++YitXbW5uDrquixW2g67rUBQFCwsLlvlWwoVLxbhCPAJcmX4y/izLMhRFAWNsVQIAQFEU4SaMMei6HtNHkiQ3rmEhIVEQFGCMiejNV1xVVdy+fRu5ubkgIktkNwwDiqLg1atXePjwIWRZFpHcTQYAfiuoKApUVcWtW7eQn58vrCcQCODixYtYXFz8rV2KGSOu78iyLPx3Zfvx48eq/tva2hrzzLt374iISNf1VZ/VNI2IiO7cuSOenZyctPQJBoMx40uSRJIkOYoHCS2Apy1FUXDkyBEUFRVBlmVhAaZpQtM00ZeDR/iSkhJcuHABHo8HRATDMLBjx46Y/vHATb+8vBznz5+HqqpQFAW6rgtL0jQNTU1NiEQiME0TY2Nj6Onpga7rtrHJDnGZZIzRtm3bqLe313alTNN0dX+t0dvbS/n5+cQYI1mWHWcFW9Pv7u4mIqJwOEyapllaIpimGfNMNDGmaZJhGKLFIy16jHiIHjscDhMRUVdXV2oEcB8qLi4mTdNI1/W0rahhGKRpGhmGkfB3t3Oapkm6rlMkEqHi4mKLLvEIUKKUt4D7Z25uLhRFSSp6xzD8JwZEp7bZ2VkEAgEx/pYtW5CTkyN+j0Qi8Hg8jufm2UqWZXi9XoyOjq72LCUMgimWnpZxeDqbnp7Gs2fP0NPTg6GhIczOzsIwDEiSBK/Xi9LSUtTX16OhoQH5+fmW593ATY0S1/8BUFVVlTCtZGCaJkUiESIiCoVCdOXKFcrJyXFUuubm5lJLSwstLS0RUeK0GT0nEZHf77foYtMSE8ADlWmarhv387GxMaqoqLCMz5uiKKLxex6PR/StrKwU+d+JHLyPUwJsix8AVFNTk9TKR2NkZIS2b99OAEhVVaG0XXCSJIlkWSZJkgQRu3btovHxcVfzVldXJySARZtBNHjgyM7Oxt69ex37UjR4STo1NYWfP3+KIob/BYD9+/ejpKQE//33H2ZnZzE4OIjBwUEAyzW+qqqIRCLIy8vDzp07HQVkxhi+fPmCYDAIAKsWRLbsOCgnHTdeU/DVqK2tpbdv38akQk3T6M2bN5bV4xaRzLx2Jbz4HTYWwNkvKipCY2MjTNN0nIr4Cn39+hXXr18XW2K+8ufOnUNrayskSYJhGCAii1Xw67Nnz4qNFN/8SJKExsZGFBQU2FoCEUGSJFy7dg3j4+MJd4urxoC6urqkfb+5uZkAiOAGgOrr64nod0Tn0Z2IaH5+XlwvLS2JQHbo0CEhDz8QaWlpcTR/bW1t6kHQ7/eTpmkUiURiStp4jff79esXFRYWCldijFFGRgYNDQ0REYmS9enTp1RVVUUFBQVUVVVFz58/FyQQEfX19VFGRobFDXbv3k0LCwu2MvH7lZWVqRPgtg7gPj08PCz8nq/c0aNHiYhocXGRiIgePHgQd+5Hjx5ZSDh8+LCwJADk8XhodHTUMl803NQBqb4cjQH3tW/fvonqjqOyslL4eygUwtWrV8EYg8fjgSRJouRtbm5GKBQSJXh1dbUYQ5IkaJqGyclJAKtHdydIOwEcc3NzMfd8Ph8YY1AUBRMTE5iZmQERQdd1mKYp9vnT09OYmZkR5405OTliDB70+DnhhiUgMzMTgPXQY35+HkQEIoLX60VWVpZQkveVZRlZWVnIzs4WfZeWlsQYXGFVVWPGTwZpJ4ALlJeXB8C6mRoeHgZjTBQ1DQ0NMAzDcjhqGAZOnz4Nn88nTnU+f/4sxuDpeOvWrZb5UkXag2AgECCv12sZKy8vj+bm5sT5QjAYpFOnTomCS5ZlOnPmDC0sLIg+gUCAfD5fzDjBYNBWrrRvhtwQEE3CsWPHRBbg4zU1NRHRchokIurv76fu7m4aGBgQ93gGuHTpkpDH4/EQY4xOnDhBRGR7QvTXCeDb1q6uLksZzHd8L168EETxlMgRDofFXJ2dnWJ3GF1G9/T0bGwCuHKaplFVVZXI3YwxociNGzdilOcIhUJ08+ZNsQ+IVr6urk6cH9rBDQH8RMh2T5As6E++v3fvHvx+PyKRiOVV2eXLl/H48WMcP34cBw8exObNmxEKhfDp0ye8fPkSIyMjljdCpmkiKysLd+/edfsmaDVYImhaLYBo2UQ7OjpESczPARK96Iw2e76j6+zsJKLEJ0MuLMC6aOkmIFrY+/fvk6qqoqTlb294gOTKRv/GZVBVlTo6OojIGiPSTQDiEeD3+1MigGjZEnp7e6m8vDyGaEVRyOPxWLIFbxUVFfThwwcxDj/2SgMBcZF2C+DglhAOh6mtrY38fj9lZGTEXZlNmzZRdXU1tbW1CfKcHohGy8oD8GoExCujCFg+ECkrK8PAwEBSx9Iroeu6pfQdHR3F4OAgpqamsLS0BFVVUVhYiH379qGoqOi3MH/KYadzR/cvKyvD0NBQvKDJYi6ixwAgXoNLkoT379+jsrISkUgkZRKA5U9fFMX+tYSmaTBNM+H3Ayuh6zoyMzPx8eNH1NTUxP1AAw4+lbGYTklJCU1MTKTkAuuJiYkJKi0ttXs36JgJYQlEBJ/Ph5MnT+LAgQPi9Xi6NiKpgv7sEE3TRF9fH548eYLv37+vavq2N6LH5Rf8UPJfgo3MrggAokiQJCkt/r8ecOP36/ql6F+ErZ5OlnRjOHryWFV+pzb9r5KQUG43Tv2vkeBIXrdR7V8hwbGcyYT1jU6CK/lSVWYjZYikdEk1sW8Ua0hajv//52g6pFiB9SBiQ/7vcDykk4w1kfV/AJly1vrwcSsAAAAASUVORK5CYII=">\n'
+    +'<title>'+nome+' '+sob+' — '+esp+'</title>\n'
+    +'<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">\n'
+    +'<style>\n'
+    +'*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}\n'
+    +'html{scroll-behavior:smooth}\n'
+    +'body{font-family:\'DM Sans\',sans-serif;overflow-x:hidden;background:'+c.bg+'}\n'
+    +'a{text-decoration:none}\n'
+    +'.rv{opacity:0;transform:translateY(16px);transition:opacity 0.6s,transform 0.6s}\n'
+    +'.rv.vis{opacity:1;transform:none}\n'
+    +'.alb-ov{opacity:0;transition:opacity 0.4s ease}\n'
+    +'div:hover>.alb-ov{opacity:1!important}\n'
+    +'div:hover .alb-img{transform:scale(1.06)}\n'
+    +'@media(max-width:768px){[style*="grid-template-columns:1fr 1fr"],[style*="grid-template-columns:1fr 2fr"],[style*="grid-template-columns:2fr 1fr"]{grid-template-columns:1fr!important}[style*="columns:3"]{columns:2!important}[style*="padding:4.5rem 3rem"],[style*="padding:4rem 3rem"],[style*="padding:2rem 3rem"],[style*="padding:1.25rem 3rem"]{padding-left:1.25rem!important;padding-right:1.25rem!important}nav div{display:none!important}}\n'
+    +'</style>\n'
+    +'</head>\n'
+    +'<body>\n'
+    +body
+    +'\n</body>\n</html>'
+
+  // Add lightbox to exported file
+  var lbHtml=[
+    '<div id=\"lb\" style=\"display:none;position:fixed;inset:0;background:rgba(0,0,0,0.95);z-index:99999;align-items:center;justify-content:center;flex-direction:column\">',
+    '<button onclick=\"lbClose()\" style=\"position:absolute;top:1.25rem;right:1.5rem;background:none;border:none;color:#fff;font-size:2.5rem;cursor:pointer;opacity:0.6\">&#215;</button>',
+    '<div id=\"lb-counter\" style=\"position:absolute;top:1.4rem;left:50%;transform:translateX(-50%);font-family:DM Sans,sans-serif;font-size:11px;letter-spacing:0.2em;color:rgba(255,255,255,0.35)\"></div>',
+    '<button onclick=\"lbMove(-1)\" style=\"position:absolute;left:1.25rem;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);color:#fff;font-size:1.75rem;width:52px;height:52px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center\">&#8249;</button>',
+    '<button onclick=\"lbMove(1)\" style=\"position:absolute;right:1.25rem;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);color:#fff;font-size:1.75rem;width:52px;height:52px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center\">&#8250;</button>',
+    '<img id=\"lb-img\" src=\"\" style=\"max-width:88vw;max-height:84vh;object-fit:contain;display:block;transition:opacity 0.25s;border-radius:2px\">',
+    '<div id=\"lb-cap\" style=\"margin-top:0.85rem;font-family:DM Sans,sans-serif;font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.3)\"></div>',
+    '</div>',
+    '<style>#lb.open{display:flex!important}img.lb-photo{cursor:zoom-in!important}img.lb-photo:hover{opacity:0.82!important}<\/style>'
+  ].join('')
+  var lbJs=[
+    'var lbImgs=[],lbIdx=0;',
+    'function lbOpen(imgs,idx,cap){lbImgs=imgs;lbIdx=idx;document.getElementById("lb").classList.add("open");document.body.style.overflow="hidden";lbShow(cap)}',
+    'function lbClose(){document.getElementById("lb").classList.remove("open");document.body.style.overflow=""}',
+    'function lbShow(cap){var img=document.getElementById("lb-img");img.style.opacity=0;img.src=lbImgs[lbIdx];img.onload=function(){img.style.opacity=1};document.getElementById("lb-counter").textContent=(lbIdx+1)+" / "+lbImgs.length;document.getElementById("lb-cap").textContent=cap||""}',
+    'function lbMove(dir){lbIdx=(lbIdx+dir+lbImgs.length)%lbImgs.length;lbShow()}',
+    'document.addEventListener("keydown",function(e){if(!document.getElementById("lb").classList.contains("open"))return;if(e.key==="ArrowLeft")lbMove(-1);else if(e.key==="ArrowRight")lbMove(1);else if(e.key==="Escape")lbClose()})',
+    'document.getElementById("lb").addEventListener("click",function(e){if(e.target===this)lbClose()})',
+    'var lbTX=0;',
+    'document.getElementById("lb").addEventListener("touchstart",function(e){lbTX=e.touches[0].clientX},{passive:true})',
+    'document.getElementById("lb").addEventListener("touchend",function(e){var dx=e.changedTouches[0].clientX-lbTX;if(Math.abs(dx)>50)lbMove(dx<0?1:-1)})',
+    'function sendWA(){var num="5582982316284";var n=document.getElementById("cf-nome")?document.getElementById("cf-nome").value||"":"";var t=document.getElementById("cf-tel")?document.getElementById("cf-tel").value||"":"";var m=document.getElementById("cf-msg")?document.getElementById("cf-msg").value||"":"";var txt="Ola Daniel! Me chamo "+n+(t?" ("+t+")":"")+".\n\n"+(m||"Gostaria de um orcamento.");window.open("https://wa.me/"+num+"?text="+encodeURIComponent(txt),"_blank")}',
+    'function lbAttach(){document.querySelectorAll("section").forEach(function(sec){if(sec.querySelector(".alb-card"))return;var imgs=Array.from(sec.querySelectorAll("img")).filter(function(i){return i.src&&i.src.indexOf("data:image")===0});if(!imgs.length)return;var srcs=imgs.map(function(i){return i.src});var h=sec.querySelector("h2,h3");var cap=h?h.textContent.trim():"";imgs.forEach(function(img,idx){img.style.cursor="zoom-in";img.onclick=function(e){e.stopPropagation();lbOpen(srcs,idx,cap)}})});document.querySelectorAll(".alb-card").forEach(function(card){var imgs=Array.from(card.querySelectorAll("img")).filter(function(i){return i.src&&i.src.indexOf("data:image")===0});if(!imgs.length)return;card.style.cursor="pointer";var cap=card.querySelector("p")?card.querySelector("p").textContent.trim():"";card.onclick=function(){lbOpen(imgs.map(function(i){return i.src}),0,cap)}})}',
+    'var obs=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add("vis")})},{threshold:0.08});document.querySelectorAll(".rv").forEach(function(el){obs.observe(el)})',
+    'if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",lbAttach)}else{setTimeout(lbAttach,200)}'
+  ].join('')
+  var lbScriptTag='<scr'+'ipt>'+lbJs+'</'+'script>'
+  // Post-process: fix Cloudflare email obfuscation
+  let full2=full.replace('</body>',albRegScript+lbHtml+lbScriptTag+'</body>')
+  // Fix file:// links
+  full2=full2.replace(/href="file:\/\/\/[^#"]*#(sec-[^"]+)"/g,'href="#$1"')
+  full2=full2.replace(/href="file:\/\/\/[^"]+"/g,'href="#"')
+  // Fix CF email obfuscation
+  full2=full2.replace(/<script[^>]*cfasync[^>]*><\/script>/g,'')
+  full2=full2.replace(/href="\/cdn-cgi\/l\/email-protection#([a-f0-9]+)"/g,function(m,enc){
+    var r=parseInt(enc.slice(0,2),16)
+    var email=''
+    for(var i=2;i<enc.length;i+=2)email+=String.fromCharCode(parseInt(enc.slice(i,i+2),16)^r)
+    return 'href="mailto:'+email+'"'
+  })
+  full2=full2.replace(/<span class="__cf_email__"[^>]*data-cfemail="([a-f0-9]+)"[^>]*>\[email[^\]]*\]<\/span>/g,function(m,enc){
+    var r=parseInt(enc.slice(0,2),16)
+    var email=''
+    for(var i=2;i<enc.length;i+=2)email+=String.fromCharCode(parseInt(enc.slice(i,i+2),16)^r)
+    return email
+  })
+  // Fix hero buttons onclick with sections.find
+  full2=full2.replace(/onclick="var t=sections\.find[^"]*Ver trabalhos<\/a>/g,
+    'onclick="document.getElementById(\'sec-_5g57ll9\').scrollIntoView({behavior:\'smooth\'});return false;" style="background:'+CT.ac+';color:'+CT.bg+';padding:0.8rem 2rem;font-size:12px;letter-spacing:0.1em;text-transform:uppercase;text-decoration:none;display:inline-block">Ver trabalhos</a>')
+  const blob=new Blob([full2],{type:'text/html'})
+
+
+
+  const a=document.createElement('a')
+  a.href=URL.createObjectURL(blob)
+  a.download=nome.toLowerCase().split(' ').join('-')+'-portfolio.html'
+  a.click()
+  showMsg('✓ Site baixado!')
+}
+
+// ─────────────────────────────────────────────
+// TAB SWITCHER
+// ─────────────────────────────────────────────
+function swTab(name,el){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'))
+  document.querySelectorAll('.tp').forEach(t=>t.classList.remove('on'))
+  el.classList.add('on')
+  document.getElementById('tp-'+name).classList.add('on')
+}
+
+// ─────────────────────────────────────────────
+// INIT
+// ─────────────────────────────────────────────
+buildThemes()
+;(function(){try{localStorage.setItem('pf_pro_v2',"{\"sectionsJSON\": \"[{\\\"id\\\": \\\"sec-_tea35w1\\\", \\\"type\\\": \\\"hero\\\", \\\"name\\\": \\\"Capa\\\", \\\"visible\\\": true, \\\"data\\\": {\\\"desc\\\": \\\"Capturo histórias reais com olhar preciso e estética profissional.\\\", \\\"stat1n\\\": \\\"ㅤ\\\", \\\"stat1l\\\": \\\"ㅤ\\\", \\\"stat2n\\\": \\\"ㅤ\\\", \\\"stat2l\\\": \\\"ㅤ\\\"}}, {\\\"id\\\": \\\"sec-_e50l0lm\\\", \\\"type\\\": \\\"about\\\", \\\"name\\\": \\\"Sobre mim\\\", \\\"visible\\\": true, \\\"data\\\": {\\\"tagline\\\": \\\"Imagens que comunicam antes das palavras.\\\", \\\"text\\\": \\\"Sou Daniel Rafael, fotógrafo e videomaker. Atendo clientes em todo o Brasil com foco em projetos comerciais e editoriais.\\\"}}, {\\\"id\\\": \\\"sec-_srse8dn\\\", \\\"type\\\": \\\"services\\\", \\\"name\\\": \\\"Serviços\\\", \\\"visible\\\": true, \\\"data\\\": {\\\"items\\\": [{\\\"name\\\": \\\"Fotografia Comercial\\\", \\\"desc\\\": \\\"Produtos, marcas e campanhas\\\"}, {\\\"name\\\": \\\"Filmagem &amp; Edição\\\", \\\"desc\\\": \\\"Vídeos institucionais e reels\\\"}, {\\\"name\\\": \\\"Fotografia de Eventos\\\", \\\"desc\\\": \\\"Corporativos e casamentos\\\"}, {\\\"name\\\": \\\"Conteúdo para Social\\\", \\\"desc\\\": \\\"Fotos e vídeos para redes\\\"}, {\\\"name\\\": \\\"Ensaio Fotográfico\\\", \\\"desc\\\": \\\"Momentos reais, registrados com sensibilidade e olhar artístico.\\\"}]}}, {\\\"id\\\": \\\"sec-_uvf4581\\\", \\\"type\\\": \\\"divider\\\", \\\"name\\\": \\\"Divisor\\\", \\\"visible\\\": true, \\\"data\\\": {\\\"style\\\": \\\"line\\\"}}, {\\\"id\\\": \\\"sec-_5g57ll9\\\", \\\"type\\\": \\\"albums\\\", \\\"name\\\": \\\"Álbuns\\\", \\\"visible\\\": true, \\\"data\\\": {\\\"cols\\\": 3, \\\"items\\\": [{\\\"name\\\": \\\"Álbum 1\\\", \\\"cover\\\": null, \\\"photos\\\": []}, {\\\"name\\\": \\\"Álbum 2\\\", \\\"cover\\\": null, \\\"photos\\\": []}, {\\\"name\\\": \\\"Álbum 3\\\", \\\"cover\\\": null, \\\"photos\\\": []}]}}, {\\\"id\\\": \\\"sec-_rgjauds\\\", \\\"type\\\": \\\"gallery\\\", \\\"name\\\": \\\"Galeria\\\", \\\"visible\\\": true, \\\"data\\\": {\\\"photos\\\": [], \\\"layout\\\": \\\"masonry\\\"}}, {\\\"id\\\": \\\"sec-_upx48mw\\\", \\\"type\\\": \\\"contact\\\", \\\"name\\\": \\\"Contato\\\", \\\"visible\\\": true, \\\"data\\\": {\\\"intro\\\": \\\"Tem um projeto em mente? Entre em contato e vamos criar algo incrível juntos.\\\"}}]\", \"themeCustom\": {\"id\": \"dark\", \"name\": \"Dark\", \"bg\": \"#0e0e0d\", \"b2\": \"#161614\", \"ink\": \"#f0ede6\", \"i2\": \"#888880\", \"ln\": \"#2a2a28\", \"ac\": \"#c8f356\", \"ft\": \"'Playfair Display',serif\"}, \"font\": \"'Playfair Display',serif\", \"fields\": {\"g-nome\": \"Daniel\", \"g-sob\": \"Rafael\", \"g-esp\": \"Fotografia & Vídeo — Brasil\", \"g-email\": \"danielfotografo1904@gmail.com\", \"g-ig\": \"@danielrafael.fotos\", \"g-ig-url\": \"https://www.instagram.com/danielrafael.fotos\", \"g-wa\": \"+55 (82) 9 82316284\", \"g-wa-num\": \"5582982316284\", \"g-wa-msg\": \"Olá Daniel! Vi seu portfólio e gostaria de um orçamento.\", \"g-loc\": \"Delmiro Gouveia, Alagoas, Brasil\"}}")}catch(e){}})()
+applyTheme('bege')
+buildSecs()
+</script>
+
+<!-- LIGHTBOX -->
+<div id="lb" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.95);z-index:99999;align-items:center;justify-content:center;flex-direction:column">
+  <button onclick="lbClose()" style="position:absolute;top:1.25rem;right:1.5rem;background:none;border:none;color:#fff;font-size:2.5rem;cursor:pointer;line-height:1;opacity:0.6;transition:opacity 0.2s" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.6">×</button>
+  <div id="lb-counter" style="position:absolute;top:1.4rem;left:50%;transform:translateX(-50%);font-family:'DM Sans',sans-serif;font-size:11px;letter-spacing:0.2em;color:rgba(255,255,255,0.35)"></div>
+  <button onclick="lbMove(-1)" style="position:absolute;left:1.25rem;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);color:#fff;font-size:1.75rem;width:52px;height:52px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background 0.2s" onmouseover="this.style.background='rgba(255,255,255,0.18)'" onmouseout="this.style.background='rgba(255,255,255,0.07)'">‹</button>
+  <button onclick="lbMove(1)" style="position:absolute;right:1.25rem;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);color:#fff;font-size:1.75rem;width:52px;height:52px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background 0.2s" onmouseover="this.style.background='rgba(255,255,255,0.18)'" onmouseout="this.style.background='rgba(255,255,255,0.07)'">›</button>
+  <img id="lb-img" src="" style="max-width:88vw;max-height:84vh;object-fit:contain;display:block;transition:opacity 0.25s;border-radius:2px">
+  <div id="lb-cap" style="margin-top:0.85rem;font-family:'DM Sans',sans-serif;font-size:11px;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.3)"></div>
+</div>
+<style>
+#lb.open{display:flex!important}
+img.lb-photo{cursor:zoom-in!important;transition:opacity 0.2s!important}
+img.lb-photo:hover{opacity:0.82!important}
+</style>
+<script>
+var lbImgs=[],lbIdx=0
+function lbOpen(imgs,idx,cap){lbImgs=imgs;lbIdx=idx;document.getElementById('lb').classList.add('open');document.body.style.overflow='hidden';lbShow(cap)}
+function lbClose(){document.getElementById('lb').classList.remove('open');document.body.style.overflow=''}
+function lbShow(cap){
+  var img=document.getElementById('lb-img')
+  img.style.opacity=0
+  img.src=lbImgs[lbIdx]
+  img.onload=function(){img.style.opacity=1}
+  document.getElementById('lb-counter').textContent=(lbIdx+1)+' / '+lbImgs.length
+  document.getElementById('lb-cap').textContent=cap||''
+}
+function lbMove(dir){lbIdx=(lbIdx+dir+lbImgs.length)%lbImgs.length;lbShow()}
+document.addEventListener('keydown',function(e){
+  if(!document.getElementById('lb').classList.contains('open'))return
+  if(e.key==='ArrowLeft')lbMove(-1)
+  else if(e.key==='ArrowRight')lbMove(1)
+  else if(e.key==='Escape')lbClose()
+})
+document.getElementById('lb').addEventListener('click',function(e){if(e.target===this)lbClose()})
+var lbTX=0
+document.getElementById('lb').addEventListener('touchstart',function(e){lbTX=e.touches[0].clientX},{passive:true})
+document.getElementById('lb').addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-lbTX;if(Math.abs(dx)>50)lbMove(dx<0?1:-1)})
+
+// Attach lightbox to all imgs rendered in preview — runs after each render()
+function lbAttach(){
+  var frame=document.getElementById('sf')
+  if(!frame)return
+  // Attach album card clicks first
+  frame.querySelectorAll('.alb-card[data-albid]').forEach(function(card){
+    card.onclick=function(e){e.stopPropagation();albOpen(card.dataset.albid)}
+  })
+  // Attach lightbox to regular section images (skip album cover images)
+  var secs=frame.querySelectorAll('section, div[id^="sec-"]')
+  secs.forEach(function(sec){
+    if(sec.querySelector('.alb-card')) return // skip album sections
+    var imgs=Array.from(sec.querySelectorAll('img')).filter(function(i){return i.src})
+    if(!imgs.length)return
+    var srcs=imgs.map(function(i){return i.src})
+    var cap=''
+    var h=sec.querySelector('h1,h2,h3')
+    if(h)cap=h.textContent.trim()
+    imgs.forEach(function(img,idx){
+      img.classList.add('lb-photo')
+      img.onclick=function(e){e.stopPropagation();lbOpen(srcs,idx,cap)}
+    })
+  })
+}
+
+// Also attach to exported site (when file is opened as final site, not editor)
+function lbAttachFinal(){
+  var secs=document.querySelectorAll('section, div[id^="sec-"]')
+  secs.forEach(function(sec){
+    var imgs=Array.from(sec.querySelectorAll('img')).filter(function(i){return i.src})
+    if(!imgs.length)return
+    var srcs=imgs.map(function(i){return i.src})
+    var cap=''
+    var h=sec.querySelector('h1,h2,h3')
+    if(h)cap=h.textContent.trim()
+    imgs.forEach(function(img,idx){
+      img.classList.add('lb-photo')
+      img.onclick=function(e){e.stopPropagation();lbOpen(srcs,idx,cap)}
+    })
+  })
+}
+
+// Hook into render() so lightbox reattaches every time preview updates
+var _origRender=typeof render==='function'?render:null
+if(_origRender){
+  window.addEventListener('load',function(){
+    var origRender=render
+    render=function(){
+      origRender.apply(this,arguments)
+      setTimeout(lbAttach,50)
+    }
+    // also hook exportSite to include lightbox in the downloaded file
+    var origExport=exportSite
+    exportSite=function(){
+      origExport.apply(this,arguments)
+    }
+  })
+}
+
+// Run on load for final exported sites
+if(document.readyState==='loading'){
+  document.addEventListener('DOMContentLoaded',lbAttachFinal)
+}else{
+  setTimeout(lbAttachFinal,100)
+}
+</script>
+</body>
+</html>
